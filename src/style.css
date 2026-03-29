@@ -175,6 +175,46 @@ path[stroke='currentColor'] {
   transition: all 0.3s ease-out;
 }
 
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.header-socials {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.header-social-link {
+  width: 2rem;
+  height: 2rem;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  border: 0.0625rem solid var(--accent-color-secondary);
+  background-color: var(--text-bg-secondary);
+  color: var(--text-color);
+  font-family: 'Oswald', 'Times New Roman', Times, serif;
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+.header-social-link:hover {
+  transform: translateY(-0.125rem);
+  box-shadow: 0 0.75rem 1.25rem -0.9rem var(--accent-color-primary);
+  background-color: var(--accent-color-secondary);
+  color: var(--background-color);
+}
+
+.header-social-link:focus-visible {
+  outline: 0.15rem solid var(--accent-color-secondary);
+  outline-offset: 0.2rem;
+}
+
 #mode-toggle svg {
   cursor: pointer;
   rotate: 40deg;
@@ -208,12 +248,22 @@ main {
   gap: 0.25rem;
 }
 
-#description a:not(#to-projects),
-.showcase-content span {
-  padding-bottom: 0.05rem;
-  border-bottom: 0.063rem dashed;
-  border-bottom-color: #5d5d56;
-  border-bottom-color: var(--accent-color-secondary);
+#description a:not(#to-projects) {
+  text-decoration: underline;
+  text-decoration-color: var(--accent-color-secondary);
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 0.08em;
+}
+
+main a:not(.proj-link):not(.detail-link):not(.landing-link):not(#to-projects) {
+  text-decoration: underline;
+  text-decoration-color: var(--accent-color-secondary);
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 0.08em;
+}
+
+main a:not(.proj-link):not(.detail-link):not(.landing-link):not(#to-projects):hover {
+  text-decoration-color: var(--text-color);
 }
 
 #to-projects {
@@ -1289,6 +1339,21 @@ main {
     height: 2.5rem;
     border-radius: 0;
     left: -2rem;
+  }
+
+  .header-actions {
+    gap: 0.5rem;
+  }
+
+  .header-socials {
+    gap: 0.35rem;
+  }
+
+  .header-social-link {
+    width: 1.7rem;
+    height: 1.7rem;
+    font-size: 0.55rem;
+    letter-spacing: 0.06em;
   }
 
   #circular-menu.active::after {

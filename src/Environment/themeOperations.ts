@@ -4,8 +4,7 @@ import { handleThemeProps, mode } from '../types';
 
 const storageKey = 'theme-preference';
 
-export let initialUserPrefferedState: mode =
-  window.matchMedia('(prefers-color-scheme: dark)').matches === true ? 'dark' : 'light';
+export let initialUserPrefferedState: mode = 'light';
 
 function toggleColorPreferenceState() {
   initialUserPrefferedState = initialUserPrefferedState === 'dark' ? 'light' : 'dark';
@@ -41,9 +40,12 @@ export const handleTheme = ({ initFlag }: handleThemeProps) => {
       // transition based on saved state of theme
       initialUserPrefferedState = savedPrefState;
       fillColors(savedPrefState);
+    } else {
+      // default to light when no saved preference
+      fillColors('light');
     }
   } else {
-    // transition based on browser agent preffered theme
+    // transition based on stored theme state
     fillColors(initialUserPrefferedState);
   }
 
@@ -58,10 +60,3 @@ export function themeToggle() {
   resetJSSetStyles(cues);
 }
 
-window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function () {
-  console.log('mode changed!!');
-  toggleColorPreferenceState();
-  handleTheme({ initFlag: true });
-
-  resetJSSetStyles(cues);
-});

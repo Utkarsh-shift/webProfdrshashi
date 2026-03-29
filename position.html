@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" data-user-theme="system">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Academic Position | Prof. Shashi Kumar</title>
+  <meta name="title" content="Prof. Shashi Kumar" />
+  <meta name="description" content="Academic position, teaching, and related responsibilities." />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+  <link rel="mask-icon" href="d.svg" color="#000000" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond&family=Oswald&display=swap" rel="stylesheet">
+  <link rel="stylesheet" as="style" href="src/style.css" />
+</head>
+<body class="detail-page">
+  <header id="header">
+    <nav>
+      <div id="circular-menu">
+        <button id="hamburger" title="Show menu options" aria-label="Show menu options">
+          <div class="bars-wrapper">
+            <div class="bar1"></div>
+            <div class="bar2"></div>
+            <div class="bar3"></div>
+          </div>
+        </button>
+        <menu class="mp-collapse" hidden id="hamburger-hidden-menu">
+          <a href="index.html" class="menu-item" id="Projects" aria-label="Go to home page">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 3 3 10h2v10h5v-6h4v6h5V10h2L12 3Z" />
+            </svg>
+            <span class="menu-value">Home</span>
+          </a>
+          <a href="profile.html" class="menu-item" aria-label="Profile and contact page">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4Zm0 2c-4.418 0-8 2.239-8 5v1h16v-1c0-2.761-3.582-5-8-5Z" />
+            </svg>
+            <span class="menu-value">Profile</span>
+          </a>
+          <a href="position.html" class="menu-item" aria-label="Academic position page">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M4 4h16v12H4V4Zm-2 14h20v2H2v-2Z" />
+            </svg>
+            <span class="menu-value">Position</span>
+          </a>
+          <a href="education.html" class="menu-item" aria-label="Education and qualifications page">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 3 1 9l11 6 9-4.909V17h2V9L12 3Zm0 13L4.2 11.5 12 7l7.8 4.5L12 16Z" />
+            </svg>
+            <span class="menu-value">Education</span>
+          </a>
+          <a href="leadership.html" class="menu-item" aria-label="Leadership and administration page">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M3 21V3h18v18H3Zm2-2h14V5H5v14Zm2-2V9h10v8H7Z" />
+            </svg>
+            <span class="menu-value">Leadership</span>
+          </a>
+          <a href="research.html" class="menu-item" aria-label="Research and publications page">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M4 4h12v6h4v10H4V4Zm2 2v12h12v-6h-4V6H6Z" />
+            </svg>
+            <span class="menu-value">Research</span>
+          </a>
+        </menu>
+      </div>
+    </nav>
+    <button id="mode-toggle" title="Toggle light and dark mode" aria-label="toggle for color scheme" aria-live="polite">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <mask id="mask">
+          <rect x="0" y="0" width="100%" height="100%" fill="white" />
+          <circle cx="12" cy="4" r="9" fill="black" />
+        </mask>
+        <circle fill="currentColor" cx="12" cy="12" r="9" mask="url(#mask)" />
+        <g fill="currentColor" opacity="0">
+          <line x1="12" y1="1" x2="12" y2="3" />
+          <line x1="12" y1="21" x2="12" y2="23" />
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+          <line x1="1" y1="12" x2="3" y2="12" />
+          <line x1="21" y1="12" x2="23" y2="12" />
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+        </g>
+      </svg>
+    </button>
+  </header>
+
+  <div id="curtain" hidden></div>
+
+  <main class="detail-main">
+    <menu id="showcase-menu" class="detail-menu" aria-hidden="true">
+      <li class="showcase-item active"><a href="profile.html">Profile & Contact</a></li>
+      <li class="showcase-item active"><a href="position.html">Academic Position</a></li>
+      <li class="showcase-item" id="showcase-menu-middle"><a href="education.html">Education & Qualifications</a></li>
+      <li class="showcase-item active"><a href="leadership.html">Leadership & Administration</a></li>
+      <li class="showcase-item active"><a href="research.html">Research & Publications</a></li>
+    </menu>
+
+    <section class="detail-hero">
+      <div class="detail-hero-content">
+        <p class="detail-kicker">Academic Position</p>
+        <h1>Professor (Full)</h1>
+        <p>
+          Department of Physics, Himachal Pradesh University, Shimla (June 1997 - Present).
+        </p>
+      </div>
+      <div class="detail-hero-media">
+        <img src="images/6n.jpg" alt="Prof. Shashi Kumar at work" />
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Present Position</h2>
+      <dl class="detail-list">
+        <dt>Organization</dt>
+        <dd>Department of Physics, Himachal Pradesh University Shimla</dd>
+        <dt>Position</dt>
+        <dd>Professor (Full)</dd>
+        <dt>From</dt>
+        <dd>June 1997</dd>
+        <dt>To</dt>
+        <dd>Present</dd>
+        <dt>Location</dt>
+        <dd>Shimla, India</dd>
+      </dl>
+    </section>
+
+    <section class="detail-section">
+      <h2>Teaching Experience</h2>
+      <dl class="detail-list">
+        <dt>Organization/University</dt>
+        <dd>Himachal Pradesh University Shimla</dd>
+        <dt>Post</dt>
+        <dd>Professor (Full)</dd>
+        <dt>From</dt>
+        <dd>June 1997</dd>
+        <dt>To</dt>
+        <dd>Present</dd>
+        <dt>Location</dt>
+        <dd>Shimla, India</dd>
+      </dl>
+    </section>
+
+    <section class="detail-section">
+      <h2>Previous Positions Timeline</h2>
+      <p class="detail-note">Scroll to follow key leadership appointments held over the years.</p>
+      <div class="timeline" data-timeline>
+        <div class="timeline-line" aria-hidden="true">
+          <span class="timeline-progress"></span>
+        </div>
+        <article class="timeline-item">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2022 - 2025</span>
+            <h3>Vice Chancellor (2nd Term)</h3>
+            <p class="timeline-meta">Himachal Pradesh Technical University, Hamirpur HP</p>
+            <p class="timeline-meta">06-05-2022 to 06-05-2025 - 03 years, 00 months, 00 days</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2011 - 2013</span>
+            <h3>Vice Chancellor (Founder)</h3>
+            <p class="timeline-meta">Himachal Pradesh Technical University, Hamirpur HP</p>
+            <p class="timeline-meta">07-01-2011 to 30-06-2013 - 02 years, 05 months, 23 days</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2008 - 2011</span>
+            <h3>Director</h3>
+            <p class="timeline-meta">University Institute of Technology, HP University Shimla</p>
+            <p class="timeline-meta">08-05-2008 to 06-01-2011 - 02 years, 07 months, 29 days</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">May 2005 - April 2006</span>
+            <h3>Professor (Associate)</h3>
+            <p class="timeline-meta"><strong>Organization:</strong> School of Physical Sciences, Jawaharlal Nehru University</p>
+            <p class="timeline-meta"><strong>Location:</strong> New Delhi, India</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">June 1997 - Present</span>
+            <h3>Professor (Full)</h3>
+            <p class="timeline-meta"><strong>Organization:</strong> Department of Physics, Himachal Pradesh University</p>
+            <p class="timeline-meta"><strong>Location:</strong> Shimla, India</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <svg id="dot" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" viewBox="0 0 30 30">
+    <circle r="2.5" cx="15" cy="15"/>
+    <text x="7.5" y="16.5">Check</text>
+  </svg>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

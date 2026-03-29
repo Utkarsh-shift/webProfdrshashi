@@ -1,4 +1,5 @@
 import { defineConfig } from 'vite';
+import { resolve } from 'path';
 import autoprefixer from 'autoprefixer';
 import { VitePWA } from 'vite-plugin-pwa'
 
@@ -10,23 +11,35 @@ export default defineConfig({
       ],
     },
   },
+  build: {
+    rollupOptions: {
+      input: {
+        main: resolve(__dirname, 'index.html'),
+        profile: resolve(__dirname, 'profile.html'),
+        position: resolve(__dirname, 'position.html'),
+        education: resolve(__dirname, 'education.html'),
+        leadership: resolve(__dirname, 'leadership.html'),
+        research: resolve(__dirname, 'research.html')
+      }
+    }
+  },
   plugins:[ VitePWA({
       registerType:'autoUpdate',
       injectRegister: 'script-defer',
       manifest: {
-        name: 'Deepanshu',
-        short_name: 'DM',
-        description: 'Software developer based in India',
+        name: 'Prof. Shashi Kumar',
+        short_name: 'Prof. Kumar',
+        description: 'Academic profile of Prof. Shashi Kumar',
         theme_color: '#ffffff',
         background_color: '#ffffff',
         icons: [{
-            "src": "/folio/android-chrome-192x192.png",
+            "src": "/webProfdrshashi/android-chrome-192x192.png",
             "sizes": "192x192",
             "type": "image/png",
             "purpose": "any"
         },
         {
-            "src": "/folio/android-chrome-512x512.png",
+            "src": "/webProfdrshashi/android-chrome-512x512.png",
             "sizes": "512x512",
             "type": "image/png",
             "purpose": "any"
@@ -36,18 +49,18 @@ export default defineConfig({
         orientation:"portrait",
         screenshots: [
           {
-           "src": "/folio/ss1.png",
+           "src": "/webProfdrshashi/ss1.png",
             "sizes": "2048x1536",
             "type": "image/png",
             "form_factor": "wide",
-            "label": "Wider view of Portfolio of Software Developer based in India"
+            "label": "Wider view of Portfolio of Prof. of physics based in India"
           },
           {
-            "src": "/folio/ssm1.png",
+            "src": "/webProfdrshashi/ssm1.png",
             "type": "image/png",
             "sizes": "720x1600",
             "form_factor": "narrow",
-            "label": "Narrower view of Portfolio of Software Developer based in India"
+            "label": "Narrower view of Portfolio of Prof. of physics based in India"
           },
       ]
       },
@@ -83,5 +96,5 @@ export default defineConfig({
       ],
       
       
-  base: '/folio/'
+  base: '/webProfdrshashi/'
 });

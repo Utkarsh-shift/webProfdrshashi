@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en" data-user-theme="system">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leadership & Administration | Prof. Shashi Kumar</title>
+  <meta name="title" content="Prof. Shashi Kumar" />
+  <meta name="description" content="Leadership, administration, and institutional contributions." />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+  <link rel="mask-icon" href="d.svg" color="#000000" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond&family=Oswald&display=swap" rel="stylesheet">
+  <link rel="stylesheet" as="style" href="src/style.css" />
+</head>
+<body class="detail-page">
+  <header id="header">
+    <nav>
+      <div id="circular-menu">
+        <button id="hamburger" title="Show menu options" aria-label="Show menu options">
+          <div class="bars-wrapper">
+            <div class="bar1"></div>
+            <div class="bar2"></div>
+            <div class="bar3"></div>
+          </div>
+        </button>
+        <menu class="mp-collapse" hidden id="hamburger-hidden-menu">
+          <a href="index.html" class="menu-item" id="Projects" aria-label="Go to home page">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 3 3 10h2v10h5v-6h4v6h5V10h2L12 3Z" />
+            </svg>
+            <span class="menu-value">Home</span>
+          </a>
+          <a href="profile.html" class="menu-item" aria-label="Profile and contact page">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4Zm0 2c-4.418 0-8 2.239-8 5v1h16v-1c0-2.761-3.582-5-8-5Z" />
+            </svg>
+            <span class="menu-value">Profile</span>
+          </a>
+          <a href="position.html" class="menu-item" aria-label="Academic position page">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M4 4h16v12H4V4Zm-2 14h20v2H2v-2Z" />
+            </svg>
+            <span class="menu-value">Position</span>
+          </a>
+          <a href="education.html" class="menu-item" aria-label="Education and qualifications page">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 3 1 9l11 6 9-4.909V17h2V9L12 3Zm0 13L4.2 11.5 12 7l7.8 4.5L12 16Z" />
+            </svg>
+            <span class="menu-value">Education</span>
+          </a>
+          <a href="leadership.html" class="menu-item" aria-label="Leadership and administration page">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M3 21V3h18v18H3Zm2-2h14V5H5v14Zm2-2V9h10v8H7Z" />
+            </svg>
+            <span class="menu-value">Leadership</span>
+          </a>
+          <a href="research.html" class="menu-item" aria-label="Research and publications page">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M4 4h12v6h4v10H4V4Zm2 2v12h12v-6h-4V6H6Z" />
+            </svg>
+            <span class="menu-value">Research</span>
+          </a>
+        </menu>
+      </div>
+    </nav>
+    <button id="mode-toggle" title="Toggle light and dark mode" aria-label="toggle for color scheme" aria-live="polite">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <mask id="mask">
+          <rect x="0" y="0" width="100%" height="100%" fill="white" />
+          <circle cx="12" cy="4" r="9" fill="black" />
+        </mask>
+        <circle fill="currentColor" cx="12" cy="12" r="9" mask="url(#mask)" />
+        <g fill="currentColor" opacity="0">
+          <line x1="12" y1="1" x2="12" y2="3" />
+          <line x1="12" y1="21" x2="12" y2="23" />
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+          <line x1="1" y1="12" x2="3" y2="12" />
+          <line x1="21" y1="12" x2="23" y2="12" />
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+        </g>
+      </svg>
+    </button>
+  </header>
+
+  <div id="curtain" hidden></div>
+
+  <main class="detail-main leadership-main">
+    <menu id="showcase-menu" class="detail-menu" aria-hidden="true">
+      <li class="showcase-item active"><a href="profile.html">Profile & Contact</a></li>
+      <li class="showcase-item active"><a href="position.html">Academic Position</a></li>
+      <li class="showcase-item" id="showcase-menu-middle"><a href="education.html">Education & Qualifications</a></li>
+      <li class="showcase-item active"><a href="leadership.html">Leadership & Administration</a></li>
+      <li class="showcase-item active"><a href="research.html">Research & Publications</a></li>
+    </menu>
+
+    <section class="detail-hero">
+      <div class="detail-hero-content">
+        <p class="detail-kicker">Leadership & Administration</p>
+        <h1>Institutional Leadership</h1>
+        <p>
+          Administrative leadership across vice chancellorship and director roles, with extensive participation in
+          academic governance and institutional development.
+        </p>
+      </div>
+      <div class="detail-hero-media">
+        <img src="images/5n.png" alt="Prof. Shashi Kumar at office" />
+      </div>
+    </section>
+
+    <section class="detail-section admin-experience">
+      <h2>Administrative Experience</h2>
+      <div class="detail-grid admin-experience-grid">
+        <div class="detail-card">
+          <h3>Vice Chancellor (2nd Term)</h3>
+          <p><strong>Organization/Institution:</strong> Himachal Pradesh Technical University, Hamirpur HP</p>
+          <p><strong>From:</strong> 06-05-2022 <strong>To:</strong> 06-05-2025</p>
+          <p><strong>Marked:</strong> 03 years, 00 months, 00 days</p>
+        </div>
+        <div class="detail-card">
+          <h3>Vice Chancellor (Founder)</h3>
+          <p><strong>Organization/Institution:</strong> Himachal Pradesh Technical University, Hamirpur HP</p>
+          <p><strong>From:</strong> 07-01-2011 <strong>To:</strong> 30-06-2013</p>
+          <p><strong>Marked:</strong> 02 years, 05 months, 23 days</p>
+        </div>
+        <div class="detail-card">
+          <h3>Director</h3>
+          <p><strong>Organization/Institution:</strong> University Institute of Technology, HP University Shimla</p>
+          <p><strong>From:</strong> 08-05-2008 <strong>To:</strong> 06-01-2011</p>
+          <p><strong>Marked:</strong> 02 years, 07 months, 29 days</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Participation and Contribution in Higher Education</h2>
+      <div class="detail-grid">
+        <div class="detail-card">
+          <h3>Leadership and Governance</h3>
+          <p><strong>Other designation:</strong> Chairman - Board of Governors, Academic Council, Finance Committee, Building and Works Committee</p>
+          <p><strong>Organization:</strong> Himachal Pradesh Technical University</p>
+          <p><strong>Area of specialization:</strong> Leadership role in overall administrative and academic affairs and institutional management</p>
+        </div>
+        <div class="detail-card">
+          <h3>Executive Council</h3>
+          <p><strong>Other designation:</strong> Member Executive Council</p>
+          <p><strong>Organization:</strong> Sardar Patel University Mandi HP</p>
+          <p><strong>Area of specialization:</strong> Executive Council (highest decision taking authority)</p>
+        </div>
+        <div class="detail-card">
+          <h3>Visitor's Nominee</h3>
+          <p><strong>Other designation:</strong> Visitor's Nominee (The President of India)</p>
+          <p><strong>Organization:</strong> Rajeev Gandhi University - A Central University</p>
+          <p><strong>Area of specialization:</strong> Representative in the various selection committees</p>
+        </div>
+        <div class="detail-card">
+          <h3>NAAC Peer Team</h3>
+          <p><strong>Other designation:</strong> Chairman, NAAC Peer Team</p>
+          <p><strong>Organization:</strong> National Assessment and Accreditation Council, Bengaluru</p>
+          <p><strong>Area of specialization:</strong> Leadership role during the conduct of NAAC peer team visit to the educational institutions in the country</p>
+        </div>
+        <div class="detail-card">
+          <h3>Governing Council</h3>
+          <p><strong>Other designation:</strong> Member Governing Council</p>
+          <p><strong>Organization:</strong> Inter University Centre of Astronomy and Astrophysics (IUCAA), Pune</p>
+          <p><strong>Area of specialization:</strong> Governing Council - administrative and academic affairs and participation in the institutional statutory body</p>
+        </div>
+        <div class="detail-card">
+          <h3>Visiting Professor</h3>
+          <p><strong>Designation:</strong> Visiting Professor</p>
+          <p><strong>Organization:</strong> Institute of Nuclear Theory, University of Washington USA</p>
+          <p><strong>Area of specialization:</strong> Theoretical nuclear physics</p>
+        </div>
+        <div class="detail-card">
+          <h3>Board of Governors</h3>
+          <p><strong>Other designation:</strong> Member - Board of Governors</p>
+          <p><strong>Organization:</strong> Inter University Centre of Astronomy and Astrophysics, Pune</p>
+          <p><strong>Area of specialization:</strong> Administrative and academic affairs and participation in institutional management</p>
+        </div>
+        <div class="detail-card">
+          <h3>DRS-II (UGC-SAP)</h3>
+          <p><strong>Other designation:</strong> Coordinator DRS-II (UGC-SAP)</p>
+          <p><strong>Organization:</strong> Department of Physics, Himachal Pradesh University Shimla</p>
+          <p><strong>Area of specialization:</strong> Leadership role in overall administrative and academic affairs of the Department of Physics</p>
+        </div>
+        <div class="detail-card">
+          <h3>Governing Council</h3>
+          <p><strong>Other designation:</strong> Member - Governing Council</p>
+          <p><strong>Organization:</strong> The Lovely Professional University, Punjab</p>
+          <p><strong>Area of specialization:</strong> Administrative and academic affairs and participation in institutional management</p>
+        </div>
+        <div class="detail-card">
+          <h3>Resource Person</h3>
+          <p><strong>Designation:</strong> Resource Person</p>
+          <p><strong>Organization:</strong> Academic Staff College HPU, JNU New Delhi, Kurukshetra University, Panjab University Chandigarh</p>
+          <p><strong>Area of specialization:</strong> Physics</p>
+        </div>
+        <div class="detail-card">
+          <h3>National Coordination Committee Induction Program</h3>
+          <p><strong>Other designation:</strong> Member - National Coordination Committee Induction Program</p>
+          <p><strong>Organization:</strong> All India Council of Technical Education, New Delhi</p>
+          <p><strong>Area of specialization:</strong> Universal Human Values</p>
+        </div>
+        <div class="detail-card">
+          <h3>Institutional Committees</h3>
+          <p><strong>Other designation:</strong> Member, Board of Governors, Governing Council, Scientific Advisory Committee, and Accelerator User's Committee</p>
+          <p><strong>Organization:</strong> Inter University Accelerator Centre, New Delhi</p>
+          <p><strong>Area of specialization:</strong> Administrative and academic affairs and participation in institutional management</p>
+        </div>
+        <div class="detail-card">
+          <h3>Board of Governors</h3>
+          <p><strong>Other designation:</strong> Member - Board of Governors</p>
+          <p><strong>Organization:</strong> Indian Institute of Information Technology Una, Himachal Pradesh</p>
+          <p><strong>Area of specialization:</strong> Administrative and academic affairs and participation in institutional management</p>
+        </div>
+        <div class="detail-card">
+          <h3>Academic Council</h3>
+          <p><strong>Other designation:</strong> Member Academic Council</p>
+          <p><strong>Organization:</strong> Delhi Technological University, New Delhi</p>
+          <p><strong>Area of specialization:</strong> Science and engineering</p>
+        </div>
+        <div class="detail-card">
+          <h3>Resource Person</h3>
+          <p><strong>Designation:</strong> Resource Person</p>
+          <p><strong>Organization:</strong> UGC HRDC</p>
+          <p><strong>Area of specialization:</strong> Nuclear physics, nuclear astrophysics and quantum computation</p>
+        </div>
+        <div class="detail-card">
+          <h3>National Governing Council</h3>
+          <p><strong>Other designation:</strong> Member - National Governing Council</p>
+          <p><strong>Organization:</strong> Vijnana Bharti - VHBA</p>
+          <p><strong>Area of specialization:</strong> A national movement of scientific knowledge with Indian philosophy</p>
+        </div>
+        <div class="detail-card">
+          <h3>Board of Management</h3>
+          <p><strong>Other designation:</strong> Member - Board of Management</p>
+          <p><strong>Organization:</strong> Chitkara University, Himachal Pradesh</p>
+          <p><strong>Area of specialization:</strong> Administrative and academic affairs and participation in institutional management</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Official Listings</h2>
+      <div class="detail-card">
+        <p>
+          HPTU Vice-Chancellor listing:
+          <a href="https://www.himtu.ac.in/en/administration/vice-chancellor" target="_blank" rel="noopener">View page</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Vijnana Bharati (VIBHA)</h2>
+      <div class="detail-card">
+        <p>
+          Vijnana Bharati is a national movement dedicated to promoting scientific temper, knowledge sharing, and
+          public outreach in science and technology.
+        </p>
+        <p><strong>Role:</strong> Prof. Shashi Dhiman, Organizing Secretary, Himachal Pradesh.</p>
+        <p>
+          Official page:
+          <a href="https://vijnanabharati.org/himachal_prdaesh.html" target="_blank" rel="noopener">View page</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Academic Programmes Formulated</h2>
+      <div class="detail-grid">
+        <div class="detail-card">
+          <h3>Implementation of National Education Policy (NEP) 2020 in HPTU</h3>
+          <p><strong>Date of approval by Academic Council:</strong> 15-07-2022</p>
+          <p><strong>Year of introduction:</strong> 2022</p>
+        </div>
+        <div class="detail-card">
+          <h3>Dual Degree BS-MBA (Major in Management and Minor in Computer Science)</h3>
+          <p><strong>Date of approval by Academic Council:</strong> 15-09-2022</p>
+          <p><strong>Year of introduction:</strong> 2024</p>
+        </div>
+        <div class="detail-card">
+          <h3>Dual Degree BS-MBA (Major in Computer Science and Minor in Management)</h3>
+          <p><strong>Date of approval by Academic Council:</strong> 15-09-2022</p>
+          <p><strong>Year of introduction:</strong> 2023</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Important MoUs Formulated</h2>
+      <div class="detail-grid">
+        <div class="detail-card">
+          <h3>Promotion and development of academic and research cooperation</h3>
+          <p><strong>Agencies/Departments:</strong> National Institute of Technical Teachers Training and Research, Chandigarh</p>
+          <p><strong>Year:</strong> 2023</p>
+        </div>
+        <div class="detail-card">
+          <h3>Academic and research collaboration and exchange</h3>
+          <p><strong>Agencies/Departments:</strong> National Institute of Technology, Delhi</p>
+          <p><strong>Year:</strong> 2024</p>
+        </div>
+        <div class="detail-card">
+          <h3>Academic and research collaboration and exchange</h3>
+          <p><strong>Agencies/Departments:</strong> National Institute of Technology, Uttarakhand</p>
+          <p><strong>Year:</strong> 2022</p>
+        </div>
+        <div class="detail-card">
+          <h3>Promotion and development of academic and research cooperation</h3>
+          <p><strong>Agencies/Departments:</strong> Dr. B. R. Ambedkar National Institute of Technology, Jalandhar</p>
+          <p><strong>Year:</strong> 2012</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Strengths & Leadership Readiness</h2>
+      <div class="detail-card">
+        <p>
+          With over three decades of distinguished service in higher education, encompassing academic leadership,
+          research, teaching, and governance, I bring a wealth of experience aligned with the responsibilities and
+          vision of the Central University of Manipur. My academic journey spans premier institutions including
+          Jawaharlal Nehru University (JNU), Indira Gandhi National Open University (IGNOU), and Himachal Pradesh
+          University.
+        </p>
+        <p>
+          As Vice Chancellor (2nd term) and Founding Vice Chancellor of Himachal Pradesh Technical University, I
+          spearheaded initiatives in institutional development, technical education reforms, research, and innovation.
+          I have also served in key administrative and academic roles, including Director of the University Institute
+          of Information Technology, and Chairman of the Department of Physics. My association with national-level
+          bodies such as UGC, AICTE, IUAC, IUCAA, and several central and state universities has strengthened my
+          understanding of public policy in education and civil service governance.
+        </p>
+        <p>
+          In addition, my extensive involvement in examinations, recruitment, curriculum design, and secrecy work gives
+          me a practical perspective on public assessment systems -- critical to Sindhu Central University's mandate. I
+          have published over 150 research papers in peer-reviewed journals, guided more than 50 scholars for their
+          research degrees, and participated in academic collaborations both in India and abroad.
+        </p>
+        <p>
+          I also completed the Academic Leadership Programme at IIM Bangalore under the Ministry of Education,
+          preparing to contribute effectively at a national institutional level. I believe my experience, integrity,
+          and commitment to public service would enable me to meaningfully contribute to Sindhu Central University's
+          mission of imparting purpose-driven higher education to the Bharatiya society.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <svg id="dot" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" viewBox="0 0 30 30">
+    <circle r="2.5" cx="15" cy="15"/>
+    <text x="7.5" y="16.5">Check</text>
+  </svg>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

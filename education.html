@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en" data-user-theme="system">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Education & Qualifications | Prof. Shashi Kumar</title>
+  <meta name="title" content="Prof. Shashi Kumar" />
+  <meta name="description" content="Education and qualifications of Prof. Shashi Kumar." />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+  <link rel="mask-icon" href="d.svg" color="#000000" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond&family=Oswald&display=swap" rel="stylesheet">
+  <link rel="stylesheet" as="style" href="src/style.css" />
+</head>
+<body class="detail-page">
+  <header id="header">
+    <nav>
+      <div id="circular-menu">
+        <button id="hamburger" title="Show menu options" aria-label="Show menu options">
+          <div class="bars-wrapper">
+            <div class="bar1"></div>
+            <div class="bar2"></div>
+            <div class="bar3"></div>
+          </div>
+        </button>
+        <menu class="mp-collapse" hidden id="hamburger-hidden-menu">
+          <a href="index.html" class="menu-item" id="Projects" aria-label="Go to home page">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 3 3 10h2v10h5v-6h4v6h5V10h2L12 3Z" />
+            </svg>
+            <span class="menu-value">Home</span>
+          </a>
+          <a href="profile.html" class="menu-item" aria-label="Profile and contact page">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4Zm0 2c-4.418 0-8 2.239-8 5v1h16v-1c0-2.761-3.582-5-8-5Z" />
+            </svg>
+            <span class="menu-value">Profile</span>
+          </a>
+          <a href="position.html" class="menu-item" aria-label="Academic position page">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M4 4h16v12H4V4Zm-2 14h20v2H2v-2Z" />
+            </svg>
+            <span class="menu-value">Position</span>
+          </a>
+          <a href="education.html" class="menu-item" aria-label="Education and qualifications page">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 3 1 9l11 6 9-4.909V17h2V9L12 3Zm0 13L4.2 11.5 12 7l7.8 4.5L12 16Z" />
+            </svg>
+            <span class="menu-value">Education</span>
+          </a>
+          <a href="leadership.html" class="menu-item" aria-label="Leadership and administration page">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M3 21V3h18v18H3Zm2-2h14V5H5v14Zm2-2V9h10v8H7Z" />
+            </svg>
+            <span class="menu-value">Leadership</span>
+          </a>
+          <a href="research.html" class="menu-item" aria-label="Research and publications page">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M4 4h12v6h4v10H4V4Zm2 2v12h12v-6h-4V6H6Z" />
+            </svg>
+            <span class="menu-value">Research</span>
+          </a>
+        </menu>
+      </div>
+    </nav>
+    <button id="mode-toggle" title="Toggle light and dark mode" aria-label="toggle for color scheme" aria-live="polite">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <mask id="mask">
+          <rect x="0" y="0" width="100%" height="100%" fill="white" />
+          <circle cx="12" cy="4" r="9" fill="black" />
+        </mask>
+        <circle fill="currentColor" cx="12" cy="12" r="9" mask="url(#mask)" />
+        <g fill="currentColor" opacity="0">
+          <line x1="12" y1="1" x2="12" y2="3" />
+          <line x1="12" y1="21" x2="12" y2="23" />
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+          <line x1="1" y1="12" x2="3" y2="12" />
+          <line x1="21" y1="12" x2="23" y2="12" />
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+        </g>
+      </svg>
+    </button>
+  </header>
+
+  <div id="curtain" hidden></div>
+
+  <main class="detail-main">
+    <menu id="showcase-menu" class="detail-menu" aria-hidden="true">
+      <li class="showcase-item active"><a href="profile.html">Profile & Contact</a></li>
+      <li class="showcase-item active"><a href="position.html">Academic Position</a></li>
+      <li class="showcase-item" id="showcase-menu-middle"><a href="education.html">Education & Qualifications</a></li>
+      <li class="showcase-item active"><a href="leadership.html">Leadership & Administration</a></li>
+      <li class="showcase-item active"><a href="research.html">Research & Publications</a></li>
+    </menu>
+
+    <section class="detail-hero">
+      <div class="detail-hero-content">
+        <p class="detail-kicker">Education & Qualifications</p>
+        <h1>Academic Background</h1>
+        <p>
+          Doctoral and postgraduate training in nuclear physics, nuclear structure, and related areas.
+        </p>
+      </div>
+      <div class="detail-hero-media">
+        <img src="images/SKD_1.jpg" alt="Prof. Shashi Kumar portrait" />
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Ph.D.</h2>
+      <div class="detail-card">
+        <dl class="detail-list">
+          <dt>Thesis title</dt>
+          <dd>Double Beta Decay Study for Some F-P and S-D-G-H Shell Nuclei in Microscopic Framework</dd>
+          <dt>University</dt>
+          <dd>Himachal Pradesh University Shimla</dd>
+          <dt>Registration/Admission</dt>
+          <dd>1992-03-30</dd>
+          <dt>Submission year</dt>
+          <dd>1996-09-16</dd>
+          <dt>Award year</dt>
+          <dd>1997-10-07</dd>
+          <dt>Documents</dt>
+          <dd>View file (uploaded)</dd>
+        </dl>
+        <h3>Salient Features of Ph.D. Research</h3>
+        <p>
+          Predicted the limits on half lives for various candidates which undergo the double beta decay processes:
+          two neutrino double beta decay and neutrinoless double beta decay. The neutrino mass limits are extracted and
+          compared with available experimental results. The non zero mass of neutrino characterises the neutrino as
+          Majorana type instead of Dirac particle.
+        </p>
+        <p>
+          Provided theoretical interpretations to the available observational data on double beta decay processes and
+          nuclear structure properties of finite nuclear many systems. Nuclear structure properties such rotational
+          energy band, transition probabilities, occupational probabilities of shells are investigated for many even
+          even nuclei.
+        </p>
+        <h3>Specialization</h3>
+        <ul class="detail-bullets specialization-list">
+          <li>Nuclear physics</li>
+          <li>Nuclear astrophysics</li>
+          <li>Neutron star physics</li>
+          <li>Quantum computation and information sciences</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>M.Phil.</h2>
+      <div class="detail-card">
+        <dl class="detail-list">
+          <dt>Thesis title</dt>
+          <dd>Nuclear Structure Studies of Ge and Se Nuclei within the Framework of Mean Field Approximation</dd>
+          <dt>University</dt>
+          <dd>HP University Shimla</dd>
+          <dt>Registration/Admission</dt>
+          <dd>1990-12-10</dd>
+          <dt>Submission year</dt>
+          <dd>1992-03-31</dd>
+          <dt>Award year</dt>
+          <dd>1992-11-23</dd>
+          <dt>Result type</dt>
+          <dd>Percentage</dd>
+          <dt>Grade/Percentage</dt>
+          <dd>62.00</dd>
+          <dt>Documents</dt>
+          <dd>View file (uploaded)</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Master's Degree</h2>
+      <div class="detail-card">
+        <dl class="detail-list">
+          <dt>Degree</dt>
+          <dd>M.Sc. Physics</dd>
+          <dt>University/Institute</dt>
+          <dd>HP University Shimla</dd>
+          <dt>Year</dt>
+          <dd>1990</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Bachelor's Degree</h2>
+      <div class="detail-card">
+        <dl class="detail-list">
+          <dt>Degree</dt>
+          <dd>B.Sc. (Prog) - Physics, Chemistry, Mathematics</dd>
+          <dt>College</dt>
+          <dd>DAV College Kangra, HP University Shimla</dd>
+          <dt>Year</dt>
+          <dd>1988</dd>
+          <dt>Result type</dt>
+          <dd>Percentage</dd>
+          <dt>Grade/Percentage</dt>
+          <dd>69.00</dd>
+          <dt>Documents</dt>
+          <dd>View file</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Senior Secondary (12th)</h2>
+      <div class="detail-card">
+        <dl class="detail-list">
+          <dt>Board/University</dt>
+          <dd>HP University Shimla</dd>
+          <dt>Subjects</dt>
+          <dd>Physics, Math, Chemistry, English</dd>
+          <dt>College</dt>
+          <dd>DAV College Kangra HP</dd>
+          <dt>Year</dt>
+          <dd>1986</dd>
+          <dt>Result type</dt>
+          <dd>Percentage</dd>
+          <dt>Grade/Percentage</dt>
+          <dd>71</dd>
+          <dt>Documents</dt>
+          <dd>View file</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Secondary (10th)</h2>
+      <div class="detail-card">
+        <dl class="detail-list">
+          <dt>Board</dt>
+          <dd>HPBOSE Dharamsala</dd>
+          <dt>Subjects</dt>
+          <dd>Math, Science, English, Hindi, Social Science, Drawing</dd>
+          <dt>School</dt>
+          <dd>Govt High School Naura, Kangra HP</dd>
+          <dt>Year</dt>
+          <dd>1983</dd>
+          <dt>Result type</dt>
+          <dd>Percentage</dd>
+          <dt>Grade/Percentage</dt>
+          <dd>65</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Other Education Details</h2>
+      <div class="detail-grid">
+        <div class="detail-card">
+          <h3>Joint CSIR-UGC National Level Test (JRF & Assistant Professorship)</h3>
+          <dl class="detail-list">
+            <dt>Main subject</dt>
+            <dd>Physics</dd>
+            <dt>Grade/Marks</dt>
+            <dd>Grade</dd>
+            <dt>Percentage/Grade</dt>
+            <dd>O</dd>
+            <dt>Year/Month</dt>
+            <dd>1989 / December</dd>
+            <dt>University/Institution</dt>
+            <dd>University Grants Commission, New Delhi</dd>
+            <dt>State/Union Territory</dt>
+            <dd>Union Government</dd>
+            <dt>Country</dt>
+            <dd>India</dd>
+          </dl>
+        </div>
+        <div class="detail-card">
+          <h3>Academic Leadership Programme for Vice Chancellors and Directors</h3>
+          <dl class="detail-list">
+            <dt>Main subject</dt>
+            <dd>Management of Academic Institutions</dd>
+            <dt>Grade/Marks</dt>
+            <dd>Grade</dd>
+            <dt>Percentage/Grade</dt>
+            <dd>O</dd>
+            <dt>Year/Month</dt>
+            <dd>2025 / March</dd>
+            <dt>University/Institution</dt>
+            <dd>Indian Institution of Management Bengaluru</dd>
+            <dt>State/Union Territory</dt>
+            <dd>Karanatka</dd>
+            <dt>Country</dt>
+            <dd>Indian</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <svg id="dot" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" viewBox="0 0 30 30">
+    <circle r="2.5" cx="15" cy="15"/>
+    <text x="7.5" y="16.5">Check</text>
+  </svg>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

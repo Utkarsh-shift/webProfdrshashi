@@ -50,6 +50,42 @@ function initPageTransition() {
   window.scrollTo({ top: targetTop });
 }
 
+function initTimeline() {
+  const timeline = document.querySelector<HTMLElement>('[data-timeline]');
+  if (!timeline) return;
+
+  const progress = timeline.querySelector<HTMLElement>('.timeline-progress');
+  const items = Array.from(timeline.querySelectorAll<HTMLElement>('.timeline-item'));
+  if (!progress || items.length === 0) return;
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-active');
+        }
+      });
+    },
+    { threshold: 0.45 },
+  );
+
+  items.forEach((item) => observer.observe(item));
+
+  const updateProgress = () => {
+    const rect = timeline.getBoundingClientRect();
+    const start = window.scrollY + rect.top;
+    const end = window.scrollY + rect.bottom - window.innerHeight * 0.25;
+    const position = window.scrollY + window.innerHeight * 0.55;
+    const total = Math.max(end - start, 1);
+    const percent = Math.min(Math.max((position - start) / total, 0), 1);
+    progress.style.height = `${percent * 100}%`;
+  };
+
+  updateProgress();
+  window.addEventListener('scroll', updateProgress, { passive: true });
+  window.addEventListener('resize', updateProgress);
+}
+
 window.addEventListener("load", () => {
   handleTheme({ initFlag: true });
   initPageTransition();
@@ -57,6 +93,7 @@ window.addEventListener("load", () => {
   eventLoader(true);
   cursorInit();
   updateShowCaseMiddle();
+  initTimeline();
   const dateElem = document.getElementById('date');
   const currDate = new Date();
 

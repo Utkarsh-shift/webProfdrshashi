@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en" data-user-theme="system">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research & Publications | Prof. Shashi Kumar</title>
+  <meta name="title" content="Prof. Shashi Kumar" />
+  <meta name="description" content="Research focus, international exposure, and publications." />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+  <link rel="mask-icon" href="d.svg" color="#000000" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond&family=Oswald&display=swap" rel="stylesheet">
+  <link rel="stylesheet" as="style" href="src/style.css" />
+</head>
+<body class="detail-page">
+  <header id="header">
+    <nav>
+      <div id="circular-menu">
+        <button id="hamburger" title="Show menu options" aria-label="Show menu options">
+          <div class="bars-wrapper">
+            <div class="bar1"></div>
+            <div class="bar2"></div>
+            <div class="bar3"></div>
+          </div>
+        </button>
+        <menu class="mp-collapse" hidden id="hamburger-hidden-menu">
+          <a href="index.html" class="menu-item" id="Projects" aria-label="Go to home page">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 3 3 10h2v10h5v-6h4v6h5V10h2L12 3Z" />
+            </svg>
+            <span class="menu-value">Home</span>
+          </a>
+          <a href="profile.html" class="menu-item" aria-label="Profile and contact page">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4Zm0 2c-4.418 0-8 2.239-8 5v1h16v-1c0-2.761-3.582-5-8-5Z" />
+            </svg>
+            <span class="menu-value">Profile</span>
+          </a>
+          <a href="position.html" class="menu-item" aria-label="Academic position page">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M4 4h16v12H4V4Zm-2 14h20v2H2v-2Z" />
+            </svg>
+            <span class="menu-value">Position</span>
+          </a>
+          <a href="education.html" class="menu-item" aria-label="Education and qualifications page">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 3 1 9l11 6 9-4.909V17h2V9L12 3Zm0 13L4.2 11.5 12 7l7.8 4.5L12 16Z" />
+            </svg>
+            <span class="menu-value">Education</span>
+          </a>
+          <a href="leadership.html" class="menu-item" aria-label="Leadership and administration page">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M3 21V3h18v18H3Zm2-2h14V5H5v14Zm2-2V9h10v8H7Z" />
+            </svg>
+            <span class="menu-value">Leadership</span>
+          </a>
+          <a href="research.html" class="menu-item" aria-label="Research and publications page">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M4 4h12v6h4v10H4V4Zm2 2v12h12v-6h-4V6H6Z" />
+            </svg>
+            <span class="menu-value">Research</span>
+          </a>
+        </menu>
+      </div>
+    </nav>
+    <button id="mode-toggle" title="Toggle light and dark mode" aria-label="toggle for color scheme" aria-live="polite">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <mask id="mask">
+          <rect x="0" y="0" width="100%" height="100%" fill="white" />
+          <circle cx="12" cy="4" r="9" fill="black" />
+        </mask>
+        <circle fill="currentColor" cx="12" cy="12" r="9" mask="url(#mask)" />
+        <g fill="currentColor" opacity="0">
+          <line x1="12" y1="1" x2="12" y2="3" />
+          <line x1="12" y1="21" x2="12" y2="23" />
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+          <line x1="1" y1="12" x2="3" y2="12" />
+          <line x1="21" y1="12" x2="23" y2="12" />
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+        </g>
+      </svg>
+    </button>
+  </header>
+
+  <div id="curtain" hidden></div>
+
+  <main class="detail-main">
+    <menu id="showcase-menu" class="detail-menu" aria-hidden="true">
+      <li class="showcase-item active"><a href="profile.html">Profile & Contact</a></li>
+      <li class="showcase-item active"><a href="position.html">Academic Position</a></li>
+      <li class="showcase-item" id="showcase-menu-middle"><a href="education.html">Education & Qualifications</a></li>
+      <li class="showcase-item active"><a href="leadership.html">Leadership & Administration</a></li>
+      <li class="showcase-item active"><a href="research.html">Research & Publications</a></li>
+    </menu>
+
+    <section class="detail-hero">
+      <div class="detail-hero-content">
+        <p class="detail-kicker">Research & Publications</p>
+        <h1>Research Focus</h1>
+        <p>
+          Nuclear physics, nuclear astrophysics, neutron star physics, and quantum computation and information sciences.
+        </p>
+      </div>
+      <div class="detail-hero-media">
+        <img src="images/Shashi_K_Dhiman.jpg" alt="Prof. Shashi Kumar portrait" />
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Ph.D. Research Summary</h2>
+      <p>
+        Predicted the limits on half lives for various candidates which undergo the double beta decay processes: two
+        neutrino double beta decay and neutrinoless double beta decay. The neutrino mass limits are extracted and compared
+        with available experimental results. The non zero mass of neutrino characterises the neutrino as Majorana type
+        instead of Dirac particle.
+      </p>
+      <p>
+        Provided theoretical interpretations to the available observational data on double beta decay processes and nuclear
+        structure properties of finite nuclear many systems. Nuclear structure properties such rotational energy band,
+        transition probabilities, occupational probabilities of shells are investigated for many even even nuclei.
+      </p>
+    </section>
+
+    <section class="detail-section">
+      <h2>International Academic Exposure</h2>
+      <div class="detail-grid">
+        <div class="detail-card">
+          <h3>Visiting Professor</h3>
+          <p><strong>Organization/University:</strong> Institute of Nuclear Physics, University Washington USA</p>
+          <p><strong>Area of assignment:</strong> Theoretical nuclear physics</p>
+          <p><strong>From:</strong> 06-04-2009 <strong>To:</strong> 22-05-2009</p>
+        </div>
+        <div class="detail-card">
+          <h3>Visitor - Invited Speaker in Conference</h3>
+          <p><strong>Organization/University:</strong> University of Surry, UK</p>
+          <p><strong>Area of assignment:</strong> Nuclear physics - neutron halo physics</p>
+          <p><strong>From:</strong> 03-01-2005 <strong>To:</strong> 10-02-2005</p>
+        
+        </div>
+        <div class="detail-card">
+          <h3>Visiting Scientist</h3>
+          <p><strong>Organization/University:</strong> Department of Physics, The University of Birmingham, UK</p>
+          <p><strong>Area of assignment:</strong> Theoretical nuclear physics</p>
+          <p><strong>From:</strong> 11-02-2005 <strong>To:</strong> 18-02-2005</p>
+         
+        </div>
+        <div class="detail-card">
+          <h3>Resource Person in Conference</h3>
+          <p><strong>Organization/University:</strong> NSCL and FRIB, Michigan State University, Lansing USA</p>
+          <p><strong>Area of assignment:</strong> Nuclear structure physics</p>
+          <p><strong>From:</strong> 05-08-2018 <strong>To:</strong> 17-08-2018</p>
+         
+        </div>
+        <div class="detail-card">
+          <h3>Visiting Professor</h3>
+          <p><strong>Organization/University:</strong> Institute of Nuclear Theory</p>
+          <p><strong>Area of assignment:</strong> Research</p>
+          <p><strong>From:</strong> 17-10-2005 <strong>To:</strong> 11-11-2005</p>
+          
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Journal/Book Contributions</h2>
+      <div class="detail-grid">
+        <div class="detail-card">
+          <h3>Contribution Count</h3>
+          <ul class="detail-bullets">
+            <li>Journal: Editor in chief 1, Editorship 1, Peer reviewer 5</li>
+            <li>Book: Book authored 0, Chapter in a book 5, Editor of book 1</li>
+            <li>Articles in recognized professional/academic journal: Single author 1, First author 34, Other/joint author 114</li>
+            <li>Many articles in popular magazines/newspapers</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Editorial & Reviewing Roles</h2>
+      <div class="detail-grid">
+        <div class="detail-card">
+          <h3>Editor-in-Chief</h3>
+          <p><strong>Journal:</strong> ISST Journal of Applied Physics</p>
+          <p><strong>ISSN:</strong> 0976-903X</p>
+          <p><strong>Type:</strong> International</p>
+        </div>
+        <div class="detail-card">
+          <h3>Editorship</h3>
+          <p><strong>Journal:</strong> Journal of Nuclear Physics, Material Sciences, Radiation and Applications</p>
+          <p><strong>ISSN:</strong> 2321-8649 (print), 2321-9289 (online)</p>
+          <p><strong>Type:</strong> International</p>
+        </div>
+        <div class="detail-card">
+          <h3>Peer Reviewer</h3>
+          <p><strong>Journal:</strong> Indian Journal of Physics</p>
+          <p><strong>ISSN:</strong> 0974-9845 (online), 0973-1458 (print)</p>
+          <p><strong>Type:</strong> International</p>
+        </div>
+        <div class="detail-card">
+          <h3>Peer Reviewer</h3>
+          <p><strong>Journal:</strong> Journal of Physics G: Nuclear and Particle Physics</p>
+          <p><strong>ISSN:</strong> 1361-6471 (online), 0954-3899 (print)</p>
+          <p><strong>Type:</strong> International</p>
+        </div>
+        <div class="detail-card">
+          <h3>Peer Reviewer</h3>
+          <p><strong>Journal:</strong> Frontiers in Physics</p>
+          <p><strong>ISSN:</strong> 2296-424X</p>
+          <p><strong>Type:</strong> International</p>
+        </div>
+        <div class="detail-card">
+          <h3>Peer Reviewer</h3>
+          <p><strong>Journal:</strong> Physical Review C (American Physical Society)</p>
+          <p><strong>ISSN:</strong> 2469-9993 (online), 2469-9985 (print)</p>
+          <p><strong>Type:</strong> International</p>
+        </div>
+        <div class="detail-card">
+          <h3>Peer Reviewer</h3>
+          <p><strong>Journal:</strong> Pramana: Journal of Physics</p>
+          <p><strong>ISSN:</strong> 03044289, 09737111</p>
+          <p><strong>Type:</strong> International</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Books and Book Chapters</h2>
+      <div class="detail-grid">
+        <div class="detail-card">
+          <h3>Phoenix Publishing House Pvt Ltd 2000</h3>
+          <p><strong>Contribution:</strong> Chapter in a book</p>
+          <p><strong>ISBN:</strong> 978-81-7319-881-6</p>
+          <p><strong>Publisher:</strong> Narosa Publishing House (2008)</p>
+        </div>
+        <div class="detail-card">
+          <h3>Isospin Invariant Neutron-Proton Pairing Correlations in N=Z Nuclei</h3>
+          <p><strong>Contribution:</strong> Chapter in a book</p>
+          <p><strong>ISBN:</strong> @2006</p>
+          <p><strong>Publisher:</strong> Himachal Pradesh University</p>
+        </div>
+        <div class="detail-card">
+          <h3>Nuclear Structure Effect in Nuclear Astrophysics</h3>
+          <p><strong>Contribution:</strong> Chapter in a book</p>
+          <p><strong>ISBN:</strong> @2006</p>
+          <p><strong>Publisher:</strong> Himachal Pradesh University</p>
+        </div>
+        <div class="detail-card">
+          <h3>Nuclear Structure Physics at the Extremes: New Directors</h3>
+          <p><strong>Contribution:</strong> Editor of book</p>
+          <p><strong>ISBN:</strong> @2006</p>
+          <p><strong>Publisher:</strong> Himachal Pradesh University</p>
+        </div>
+        <div class="detail-card">
+          <h3>Multifragmentation in Heavy-Ion Reactions Theory and Experiments</h3>
+          <p><strong>Contribution:</strong> Chapter in a book</p>
+          <p><strong>ISBN:</strong> 978-1-003-38513-4</p>
+          <p><strong>Publisher:</strong> Jenny Stanford Publishing (2024)</p>
+        </div>
+        <div class="detail-card">
+          <h3>Nuclear Structure and Dynamics</h3>
+          <p><strong>Contribution:</strong> Chapter in a book</p>
+          <p><strong>ISBN:</strong> 81-7484-032-X</p>
+          <p><strong>Publisher:</strong> Phoenix Publishing House Pvt Ltd (2000)</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Selected Publications</h2>
+      <div class="detail-grid">
+        <div class="detail-card">
+          <h3>Book Chapter</h3>
+          <p><strong>Contribution:</strong> Chapter in a book</p>
+          <p><strong>Title:</strong> Phoenix Publishing House Pvt Ltd 2000</p>
+          <p><strong>ISSN/ISBN:</strong> 978-81-7319-881-6</p>
+          <p><strong>Publisher:</strong> Narosa Publishing House 2008</p>
+        </div>
+        <div class="detail-card">
+          <h3>Mass and Radius of Rotating Protoneutron Star with in Extended Relativistic Mean Field Model and Their Corelation with Frequency</h3>
+          <p><strong>Contribution:</strong> Other/Joint author</p>
+          <p><strong>ISSN/ISBN:</strong> 63</p>
+          <p><strong>Type:</strong> International</p>
+          <p><strong>Journal:</strong> DAE International Symp. on Nucl. Phys. 63 (2018) 780</p>
+        </div>
+        <div class="detail-card">
+          <h3>Parametric Relationship Between Properties of Static Limit and Rotating Equilibrium Sequences of Compact Stars</h3>
+          <p><strong>Contribution:</strong> First author</p>
+          <p><strong>ISSN/ISBN:</strong> 55</p>
+          <p><strong>Type:</strong> National</p>
+          <p><strong>Journal:</strong> DAE-BRNS Symp. on Nuclear Physics Vol 55, 456 (2010)</p>
+        </div>
+        <div class="detail-card">
+          <h3>Correlation in the Properties of Static and Rotating Compact Star within Extended Relativistic Mean Field Model</h3>
+          <p><strong>Contribution:</strong> Other/Joint author</p>
+          <p><strong>ISSN/ISBN:</strong> 62</p>
+          <p><strong>Type:</strong> National</p>
+          <p><strong>Journal:</strong> DAE Symp. on Nucl. Phys. 62 (2017) 722</p>
+        </div>
+        <div class="detail-card">
+          <h3>Spin and Parity Assignment in 206AT Based on Polarization Asymmetry and RDCO Measurements</h3>
+          <p><strong>Contribution:</strong> Other/Joint author</p>
+          <p><strong>ISSN/ISBN:</strong> 66</p>
+          <p><strong>Type:</strong> National</p>
+          <p><strong>Journal:</strong> DAE Symp. on Nucl. Phys. 66 (2022) 102</p>
+        </div>
+        <div class="detail-card">
+          <h3>A New Approach to Evaluate Rotational Energies in 124-132BA Nuclei</h3>
+          <p><strong>Contribution:</strong> Other/Joint author</p>
+          <p><strong>ISSN/ISBN:</strong> 52</p>
+          <p><strong>Type:</strong> National</p>
+          <p><strong>Journal:</strong> DAE-BRNS Symp. on Nuclear Physics Vol 52, 201 (2007)</p>
+        </div>
+        <div class="detail-card">
+          <h3>Relativistic Approach for the Determination of Nuclear and Neutron Star Properties in Consideration of PREX-II Results</h3>
+          <p><strong>Contribution:</strong> Other/Joint author</p>
+          <p><strong>ISSN/ISBN:</strong> 2469-9993 (online), 2469-9985 (print)</p>
+          <p><strong>Type:</strong> International</p>
+          <p><strong>Journal:</strong> Physical Review C 107, 015803 (2023)</p>
+          <p><strong>DOI:</strong> 10.1103/PHYSREVC.107.015803</p>
+        </div>
+        <div class="detail-card">
+          <h3>Influence of Pairing in Double Beta Decay of 48CA</h3>
+          <p><strong>Contribution:</strong> First author</p>
+          <p><strong>ISSN/ISBN:</strong> 0973-7111</p>
+          <p><strong>Type:</strong> International</p>
+          <p><strong>Journal:</strong> Pramana Journal of Physics Vol. 74, No. 3 (2010) pp. 365-376</p>
+        </div>
+        <div class="detail-card">
+          <h3>A Study of Lambda Hypernuclei within the Skyrme-Hartree-Fock Model</h3>
+          <p><strong>Contribution:</strong> First author</p>
+          <p><strong>ISSN/ISBN:</strong> 0375-9474 (print), 1873-1554 (online)</p>
+          <p><strong>Type:</strong> International</p>
+          <p><strong>Journal:</strong> Nuclear Physics A Volume 886, 15 July 2012, Pages 71-91</p>
+          <p><strong>DOI:</strong> 10.1016/J.NUCLPHYSA.2012.05.005</p>
+        </div>
+        <div class="detail-card">
+          <h3>A Study of Neutron Skin Thickness at Neutron Magic 28, 50 and 82 within Relativistic Hartee Bogoliubov Approximation</h3>
+          <p><strong>Contribution:</strong> Other/Joint author</p>
+          <p><strong>ISSN/ISBN:</strong> 62</p>
+          <p><strong>Type:</strong> National</p>
+          <p><strong>Journal:</strong> DAE Symp. on Nucl. Phys. 62 (2017) 148</p>
+        </div>
+        <div class="detail-card">
+          <h3>An Investigation of Binding Energy for Even-Even Exotic Isotopes within Skyrme-Hartree-Fock-Bogoliubov Formalism</h3>
+          <p><strong>Contribution:</strong> Other/Joint author</p>
+          <p><strong>ISSN/ISBN:</strong> 63</p>
+          <p><strong>Type:</strong> International</p>
+          <p><strong>Journal:</strong> DAE International Symp. on Nucl. Phys. 63 (2018) 242</p>
+        </div>
+        <div class="detail-card">
+          <h3>New ANC Measurement of the Astrophysical S17-Factor from D(7BE,8B)N Reaction</h3>
+          <p><strong>Contribution:</strong> Other/Joint author</p>
+          <p><strong>ISSN/ISBN:</strong> 1551-7616 (online), 0094-243X (print)</p>
+          <p><strong>Type:</strong> International</p>
+          <p><strong>Journal:</strong> AIP Conf. Proc. 704, 563-568 (2004)</p>
+          <p><strong>DOI:</strong> 10.1063/1.1737156</p>
+        </div>
+        <div class="detail-card">
+          <h3>Majoron Emission in Neutrinoless Double Beta Decays</h3>
+          <p><strong>Contribution:</strong> First author</p>
+          <p><strong>ISSN/ISBN:</strong> 41</p>
+          <p><strong>Type:</strong> National</p>
+          <p><strong>Journal:</strong> DAE Symp. on Nucl. Phys. 41 (1998)</p>
+        </div>
+        <div class="detail-card">
+          <h3>Microscopic Study of Shape Evolution and Ground State Properties in Even-Even CD Isotopes Using Covariant DFT</h3>
+          <p><strong>Contribution:</strong> Other/Joint author</p>
+          <p><strong>ISSN/ISBN:</strong> 0375-9474 (print), 1873-1554 (online)</p>
+          <p><strong>Type:</strong> International</p>
+          <p><strong>Journal:</strong> Nuclear Physics A 1001 (2020) 121935</p>
+          <p><strong>DOI:</strong> 10.1016/J.NUCLPHYSA.2020.121935</p>
+        </div>
+        <div class="detail-card">
+          <h3>Effect of Nuclear Deformation on Proton Bubble Structure in Z = 14 Isotopes</h3>
+          <p><strong>Contribution:</strong> Other/Joint author</p>
+          <p><strong>ISSN/ISBN:</strong> 1434-601X (electronic), 1434-6001 (print)</p>
+          <p><strong>Type:</strong> International</p>
+          <p><strong>Journal:</strong> Eur. Phys. J. A (2022) 58:143</p>
+          <p><strong>DOI:</strong> 10.1140/EPJA/S10050-022-00801-Y</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Complete Publications & Contributions</h2>
+      <details class="detail-disclosure">
+        <summary>Full list of journal, book, and editorial contributions (1-162)</summary>
+        <div class="detail-card">
+          <ol class="detail-bullets publications-list">
+            <li>Nature: Book. Contribution: Chapter in a book. Title: Phoenix Publishing House Pvt Ltd 2000. ISSN/ISBN: 978-81-7319-881-6. Publisher: Narosa Publishing House 2008.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Mass and radius of rotating protoneutron star with in extended relativistic mean field model and their corelation with frequency. ISSN/ISBN: 63. Type: International. Journal: DAE International Symp. on Nucl. Phys. 63 (2018) 780.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Parametric relationship between properties of static limit and rotating equilibrium sequences of compact stars. ISSN/ISBN: 55. Type: National. Journal: DAE-BRNS Symp. on Nuclear Physics Vol 55, 456 (2010).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Correlation in the properties of static and rotating compact star within extended relativistic mean field model. ISSN/ISBN: 62. Type: National. Journal: DAE Symp. on Nucl. Phys. 62 (2017) 722.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Spin and parity assignment in 206AT based on polarization asymmetry and RDCO measurements. ISSN/ISBN: 66. Type: National. Journal: DAE Symp. on Nucl. Phys. 66 (2022) 102.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: A new approach to evaluate rotational energies in 124-132BA nuclei. ISSN/ISBN: 52. Type: National. Journal: DAE-BRNS Symp. on Nuclear Physics Vol 52, 201 (2007).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Relativistic approach for the determination of nuclear and neutron star properties in consideration of PREX-II results. ISSN/ISBN: 2469-9993 (online), 2469-9985 (print). Type: International. Journal: Physical Review C 107, 015803 (2023). DOI: 10.1103/PHYSREVC.107.015803.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Influence of pairing in double beta decay of 48CA. ISSN/ISBN: 0973-7111. Type: International. Journal: Pramana Journal of Physics Vol. 74, No. 3 (2010) pp. 365-376.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: A study of Lambda hypernuclei within the Skyrme-Hartree-Fock model. ISSN/ISBN: 0375-9474 (print), 1873-1554 (online). Type: International. Journal: Nuclear Physics A Volume 886, 15 July 2012, Pages 71-91. DOI: 10.1016/J.NUCLPHYSA.2012.05.005.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: A study of neutron skin thickness at neutron magic 28, 50 and 82 within relativistic Hartee Bogoliubov approximation. ISSN/ISBN: 62. Type: National. Journal: DAE Symp. on Nucl. Phys. 62 (2017) 148.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: An investigation of binding energy for even-even exotic isotopes within Skyrme-Hartree-Fock-Bogoliubov formalism. ISSN/ISBN: 63. Type: International. Journal: DAE International Symp. on Nucl. Phys. 63 (2018) 242.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: New ANC measurement of the astrophysical S17-factor from D(7BE,8B)N reaction. ISSN/ISBN: 1551-7616 (online), 0094-243X (print). Type: International. Journal: AIP Conf. Proc. 704, 563-568 (2004). DOI: 10.1063/1.1737156.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Majoron emission in neutrinoless double beta decays. ISSN/ISBN: 41. Type: National. Journal: DAE Symp. on Nucl. Phys. 41 (1998).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Microscopic study of shape evolution and ground state properties in even-even Cd isotopes using covariant DFT. ISSN/ISBN: 0375-9474 (print), 1873-1554 (online). Type: International. Journal: Nuclear Physics A 1001 (2020) 121935. DOI: 10.1016/J.NUCLPHYSA.2020.121935.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Effect of nuclear deformation on proton bubble structure in Z = 14 isotopes. ISSN/ISBN: 1434-601X (electronic), 1434-6001 (print). Type: International. Journal: Eur. Phys. J. A (2022) 58:143. DOI: 10.1140/EPJA/S10050-022-00801-Y.</li>
+            <li>Nature: Book. Contribution: Chapter in a book. Title: Isospin invariant neutron-proton pairing correlations in N=Z nuclei. ISSN/ISBN: @2006. Publisher: Himachal Pradesh University.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Observational constraint from the heaviest pulsar on the equation of state of dense matter in relativistic mean field model. ISSN/ISBN: 2469-9993 (online), 2469-9985 (print). Type: International. Journal: Physical Review C 107, 055805 (2023). DOI: 10.1103/PHYSREVC.107.055805.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Some systematics of the double beta decay sensitive nuclei in mass 100-130 region. ISSN/ISBN: 39. Type: National. Journal: DAE Symp. on Nucl. Phys. 39 (1996).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Compact stars and the equation of state of dense nuclear matter. ISSN/ISBN: 53. Type: National. Journal: DAE-BRNS Nucl. Phys. Vol. 53, 797 (2008).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Protoneutron star within the extended field theoretical model. ISSN/ISBN: 55. Type: International. Journal: DAE-BRNS Symp. on Nuclear Physics Vol 55, 460 (2010).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Structural properties of hybrid star with CFL locking in quark phase. ISSN/ISBN: 62. Type: National. Journal: DAE Symp. on Nucl. Phys. 62 (2017) 676.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: CREX- and PREX-II-motivated relativistic interactions and their implications for the bulk properties of NM and neutron stars. ISSN/ISBN: 2469-9993 (online), 2469-9985 (print). Type: International. Journal: Physical Review C 107, 055801 (2023). DOI: 10.1103/PHYSREVC.107.055801.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: The study of nuclear structure properties of neutron-rich even-even 200-216 Hg isotopes. ISSN/ISBN: 65. Type: International. Journal: DAE Symp. on Nucl. Phys. 65 (2021) 100.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Evolution of nuclear shapes in light nuclei from proton- to neutron-rich side. ISSN/ISBN: 0587-4254 (print), 1509-5770 (electronic). Type: International. Journal: Acta Physica Polonica B, Vol. 52 (2021) No 5. DOI: 10.5506/APHYSPOLB.52.401.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: A study of shell structure in Si, S, Ar and Ca nuclides within relativistic Hartree Bogoliubov approximation. ISSN/ISBN: 62. Type: National. Journal: DAE Symp. on Nucl. Phys. 62 (2017) 150.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Double beta decay half-lives for 76Ge and 82Se. ISSN/ISBN: 1. Type: National. Journal: DAE HEP Symp. Vol. 1 (1994-95).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Protoneutron star rotating with Keplerian frequency within relativistic mean field model. ISSN/ISBN: 64. Type: National. Journal: DAE Symp. on Nucl. Phys. 64 (2019) 618.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Two neutrino double beta decay matrix elements and half-life for 76Ge and 82Se nuclei. ISSN/ISBN: 36. Type: National. Journal: DAE Symp. (Nucl. Phys.) Proc. 36B (1993) 36.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Double-Lambda hypernuclei within a Skyrme-Hartree-Fock approach. ISSN/ISBN: 56. Type: National. Journal: DAE Symp. on Nucl. Phys. 56 (2011) 310.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Study of neutron-proton pairing correlation for N = Z 70Kr, 76Sr, and 80Zr nuclei. ISSN/ISBN: 55. Type: National. Journal: DAE-BRNS Symp. on Nuclear Physics Vol 55, 196 (2010).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: The NP interaction effects on the double-beta decay nuclear matrix elements for medium-mass nuclei. ISSN/ISBN: 1063-7788 (print), 1562-692X (online). Type: International. Journal: Physics of Atomic Nuclei, Vol. 67, No. 11, 2004, pp. 2021-2026 (from Yadernaya Fizika, Vol. 67, No. 11, 2004, pp. 2043-2047).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Isospin invariant N-P pairing correlations in N = Z nuclei. ISSN/ISBN: 47. Type: National. Journal: DAE-BRNS Symp. on Nuclear Physics Vol 47, 30 (2004).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Rutherford backscattering spectroscopic analysis for thick nuclear targets. ISSN/ISBN: 64. Type: National. Journal: DAE Symp. on Nucl. Phys. 64 (2019) 190.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Astrophysical S17 (0) factor from a measurement of the 2 H(7Be,8B)N reaction at E.C.M. = 4.5 MeV. ISSN/ISBN: 2469-9993 (online), 2469-9985 (print). Type: International. Journal: Physical Review C 73, 015808 (2006). DOI: 10.1103/PHYSREVC.73.015808.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Empirical relationship in the properties of static and rotating protoneutron star. ISSN/ISBN: 57. Type: National. Journal: DAE Symp. on Nucl. Phys. 57 (2012) 614.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Implications of isoscalar and isovector scalar meson mixed interaction on nuclear and neutron star properties. ISSN/ISBN: 2469-9993 (online), 2469-9985 (print). Type: International. Journal: Physical Review C 108, 055802 (2023). DOI: 10.1103/PHYSREVC.108.055802.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Nuclear shape evolution in palladium isotopes. ISSN/ISBN: 0587-4254 (print), 1509-5770 (electronic). Type: International. Journal: Acta Physica Polonica B Vol. 52 (2021) No 12. DOI: 10.5506/APHYSPOLB.52.1433.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Prediction of energies of yrast band in some even-even nuclei. ISSN/ISBN: 57. Type: National. Journal: DAE Symp. on Nucl. Phys. 57 (2012) 370.</li>
+            <li>Nature: Journal. Contribution: Peer reviewer for. Title: Indian Journal of Physics. ISSN/ISBN: 0974-9845 (electronic), 0973-1458 (print). Type: International.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Relativistic approach for studying the properties of nuclear matter and neutron stars. ISSN/ISBN: 9788195473397. Type: International. Journal: DAE Symp. on Nucl. Phys. 67 (2023) 809.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Nuclear matter and neutron star properties constrained by CREX results and astrophysical constraints: a covariance study. ISSN/ISBN: 2058-6132 (online), 1674-1137 (print). Type: International. Journal: Chinese Physics C Vol. 49, No. 8 (2025). DOI: 10.1088/1674-1137/ADC65B.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Deformation effect on proton bubble structure in N = 28 isotones. ISSN/ISBN: 2321-8649 (print), 2321-9289 (online). Type: International. Journal: J. Nucl. Phys. Mat. Sci. Rad. A, Vol. 9, No. 2 (2022), pp. 169-175. DOI: 10.15415/JNP.2022.92025.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Quantum teleportation using symmetric states as quantum channel. ISSN/ISBN: 0020-7748 (print), 1572-9575 (web). Type: International. Journal: International Journal of Theoretical Physics.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Stable configurations of hybrid stars with color-flavor-locked core. ISSN/ISBN: 2470-0029 (online), 2470-0010 (print). Type: International. Journal: Physical Review D 79, 103006 (2009). DOI: 10.1103/PHYSREVD.79.103006.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Neutron-proton pairing correlation for the rotational motion of N = Z 72Kr, 76Sr, and 80Zr nuclei. ISSN/ISBN: 0218-3013 (print), 1793-6608 (online). Type: International. Journal: International Journal of Modern Physics E Vol. 20, No. 08, pp. 1687-1699 (2011). DOI: 10.1142/S0218301311019568.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: A new RMF parameterization constraints of properties of finite nuclei, bulk nuclear matter, neutron stars and GW170817. ISSN/ISBN: 65. Type: International. Journal: DAE Symp. on Nucl. Phys. 65 (2021) 482.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Effect of hyperon meson coupling parameter on Keplerian frequency of compact star. ISSN/ISBN: 9788196745356. Type: International. Journal: DAE Symp. on Nucl. Phys. 68 (2024) 759.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Shape transitions and shell structure study in zirconium, molybdenum and ruthenium. ISSN/ISBN: 0375-9474 (print), 1873-1554 (online). Type: International. Journal: Nuclear Physics A Volume 1014, October 2021, 122254. DOI: 10.1016/J.NUCLPHYSA.2021.122254.</li>
+            <li>Nature: Book. Contribution: Chapter in a book. Title: Nuclear structure effect in nuclear astrophysics. ISSN/ISBN: @2006. Publisher: Himachal Pradesh University.</li>
+            <li>Nature: Journal. Contribution: Editorship. Title: Journal of Nuclear Physics, Material Sciences, Radiation and Applications. ISSN/ISBN: 2321-8649 (print), 2321-9289 (online). Type: International.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Effective Lambda N and Lambda Lambda interactions with the Skyrme-Hartree-Fock theory. ISSN/ISBN: 54. Type: International. Journal: DAE-BRNS Symp. on Nuclear Physics Vol 54, 460 (2009).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Temperature effects in quark matter symmetry free energy. ISSN/ISBN: 62. Type: National. Journal: DAE Symp. on Nucl. Phys. 62 (2017) 696.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Relativistic mean field model parametrizations in the light of GW170817, GW190814, and PSR J0740+6620. ISSN/ISBN: 2469-9993 (online), 2469-9985 (print). Type: International. Journal: Physical Review C 106, 025803 (2022). DOI: 10.1103/PHYSREVC.106.025803.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Importance of the structure of 8B nucleus. ISSN/ISBN: 47. Type: National. Journal: DAE-BRNS Symp. on Nuclear Physics Vol 47, 92 (2004).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Relativistic description of dense matter EOS and neutron star observables constrained by recent astrophysical observations. ISSN/ISBN: 1361-6471 (online), 0954-3899 (print). Type: International. Journal: J. Phys. G: Nucl. Part. Phys. 51 (2024) 085201 (25 pp). DOI: 10.1088/1361-6471/AD5033.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Dense nuclear matter in relativistic mean field model with isoscalar and isovector meson mixing interaction. ISSN/ISBN: 9788195473397. Type: International. Journal: DAE Symp. on Nucl. Phys. 67 (2023) 797.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Effect of hyperon meson coupling parameter on Keplerian frequency of compact star. ISSN/ISBN: 9788196745356. Type: International. Journal: DAE Symp. Nucl. Phys. 68 (2025) 759-760 (contribution to 68th DAE Symposium on Nuclear Physics).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Ground and gamma band energy systematics in even xenon and barium nuclei. ISSN/ISBN: 1208-6045 (print), 0008-4204 (web). Type: International. Journal: Canadian Journal of Physics Volume 88, Number 3, March 2010.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Nuclear matter and neutron-star properties with the framework of Skyrme Hartree Fock theory. ISSN/ISBN: 56. Type: National. Journal: DAE Symp. on Nucl. Phys. 56 (2011) 694.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Possibility of deformed dual bubble-like structure in light nuclei. ISSN/ISBN: 2190-5444. Type: International. Journal: Eur. Phys. J. Plus (2021) 136:1027. DOI: 10.1140/EPJP/S13360-021-02036-0.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Structure of 8B and astrophysical S17 factor. ISSN/ISBN: 1361-6471 (linking ISSN 0954-3899). Type: International. Journal: Journal of Physics G: Nuclear and Particle Physics Vol. 31 (2005) S1531-S1535.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: SUSY accompanied neutrino exchange mechanism of neutrinoless double beta decay. ISSN/ISBN: 42. Type: National. Journal: DAE Symp. on Nucl. Phys. 42 (1999).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Temperature and density dependence of asymmetric nuclear matter and protoneutron star properties within an extended RMF. ISSN/ISBN: 2469-9993 (online), 2469-9985 (print). Type: International. Journal: Physical Review C 84, 045804 (2011). DOI: 10.1103/PHYSREVC.84.045804.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Testing of Q-Q and pairing interaction for the calculation of dynamic characteristics in case of some palladium nuclei. ISSN/ISBN: 35. Type: International. Journal: DAE Symp. (Nucl. Phys.) Proc. 35B (1992) 74.</li>
+            <li>Nature: Book. Contribution: Editor of book. Title: Nuclear structure physics at the extremes: new directors. ISSN/ISBN: @2006. Publisher: Himachal Pradesh University.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Properties of rotating protoneutron star within the extended field theoretical model. ISSN/ISBN: 56. Type: National. Journal: DAE Symp. on Nucl. Phys. 56 (2011) 724.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Fabrication and characterization of 169Tm target for nuclear lifetime measurements. ISSN/ISBN: 1872-9584 (online), 0168-583X (print). Type: International. Journal: Nuclear Instruments and Methods in Physics Research B 511 (2022) 1-5. DOI: 10.1016/J.NIMB.2021.10.014.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Low density equation of state of symmetric and asymmetric nuclear matter within an extended relativistic mean field model. ISSN/ISBN: 58. Type: National. Journal: DAE Symp. on Nucl. Phys. 58 (2013) 816.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: New effective interaction in the light of massive neutron star within relativistic mean field model. ISSN/ISBN: 9788195473397. Type: International. Journal: DAE Symp. on Nucl. Phys. 67 (2023) 801.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Systematics of beta beta decay sensitive medium mass nuclei using quadrupole-quadrupole plus pairing interactions. ISSN/ISBN: 2469-9993 (online), 2469-9985 (print). Type: International. Journal: Physical Review C 64, 024310. DOI: 10.1103/PHYSREVC.64.024310.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Monopole corrected effective interactions for Tz = 0,1,2 nuclei of Kr, Sr, and Zr within vibrational mean field theory. ISSN/ISBN: 55. Type: International. Journal: DAE-BRNS Symp. on Nuclear Physics Vol 55, 194 (2010).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Effects of Omega meson self-coupling on the properties of finite nuclei and neutron stars. ISSN/ISBN: 2469-9993 (online), 2469-9985 (print). Type: International. Journal: Physical Review C 74, 034323 (2006). DOI: 10.1103/PHYSREVC.74.034323.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Effects of an isovector scalar meson on the equation of state of dense matter within a relativistic mean field model. ISSN/ISBN: 2469-9993 (online), 2469-9985 (print). Type: International. Journal: Physical Review C 106, 045806 (2022). DOI: 10.1103/PHYSREVC.106.045806.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Microscopic study of shape evolution and some important ground state properties of 190-210 Au isotopes. ISSN/ISBN: 0218-3013 (print), 1793-6608 (online). Type: International. Journal: International Journal of Modern Physics E Vol. 30, No. 6 (2021) 2150049 (22 pages). DOI: 10.1142/S021830132150049X.</li>
+            <li>Nature: Book. Contribution: Chapter in a book. Title: Multifragmentation in heavy-ion reactions theory and experiments. ISSN/ISBN: 978-1-003-38513-4. Publisher: Jenny Stanford Publishing 2024.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Properties of rotating compact star within extended relativistic mean field model. ISSN/ISBN: 62. Type: National. Journal: DAE Symp. on Nucl. Phys. 62 (2017) 710.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Trends of nuclear matter and neutron-star observables post CREX-PREX-II results within the relativistic mean field model. ISSN/ISBN: 2469-9993 (online), 2469-9985 (print). Type: International. Journal: Physical Review C 110, 055802 (2024). DOI: 10.1103/PHYSREVC.110.055802.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Exploring the extended density-dependent Skyrme effective forces for normal and isospin-rich nuclei to neutron stars. ISSN/ISBN: 2469-9993 (online), 2469-9985 (print). Type: International. Journal: Physical Review C 73, 034319 (2006). DOI: 10.1103/PHYSREVC.73.034319.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: E(5) critical point symmetry in 48Ti and 52Ti. ISSN/ISBN: 9788196745356. Type: International. Journal: DAE Symp. on Nucl. Phys. 68 (2024).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: The S17(0)-factor for 7Be (p,gamma)8B reaction from the analysis of nuclear reactions and structure. ISSN/ISBN: 43. Type: International. Journal: DAE-BRNS Symp. on Nuclear Physics Vol 43, 444 (2004).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: New equations of state for dense nuclear matter properties. ISSN/ISBN: 0375-9474 (print), 1873-1554 (online). Type: International. Journal: Nuclear Physics A 1040 (2023) 122762. DOI: 10.1016/J.NUCLPHYSA.2023.122762.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Equations of state of quark star in color-flavour-locking phase. ISSN/ISBN: 61. Type: National. Journal: DAE-BRNS Symp. on Nucl. Phys. 60 (2015) 880.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Neutrinoless double beta-decay in left-right symmetric models. ISSN/ISBN: 43. Type: International. Journal: DAE-BRNS Symp. on Nuclear Physics Vol 43, 446 (2000).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: A new measurement of D(7Be,8B)N reaction at E(C.M.) = 4.5 MeV for the extraction of S17(0) factor using ANC method. ISSN/ISBN: 0375-9474. Type: International. Journal: Nuclear Physics A 746. DOI: 10.1016/J.NUCLPHYSA.2004.09.090.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: In search of empirical rule relating E21+ and B(E2; 0+1 - 2+1) in asymmetric even-even nuclei of mass region A = 90-120. ISSN/ISBN: 1208-6045 (print), 0008-4204 (web). Type: International. Journal: Canadian Journal of Physics, Vol 91, Issue 10, 777-782 (2013).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: A study of neutron skin thickness in neutron rich nuclei within Skyrme-Hartree-Fock-Bogoliubov formalism. ISSN/ISBN: 63. Type: International. Journal: DAE International Symp. on Nucl. Phys. 63 (2018).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Single-neutron and two-neutron separation energies in odd-A nuclides of Ar and Ca. ISSN/ISBN: 65. Type: National. Journal: DAE Symp. on Nucl. Phys. 65 (2021) 150.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Fixing of monopole strength through transition charge density study of 70Ge nucleus. ISSN/ISBN: 43. Type: International. Journal: DAE-BRNS Symp. on Nuclear Physics Vol 43, 250 (2004).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Microscopic study of binding energies in odd-mass exotic isotopes within RHB and HFB formalism. ISSN/ISBN: 65. Type: International. Journal: DAE Symp. on Nucl. Phys. 65 (2021) 148.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Reduction of N=28 shell gap in light neutron-rich nuclei. ISSN/ISBN: 65. Type: International. Journal: DAE Symp. on Nucl. Phys. 65 (2021) 180.</li>
+            <li>Nature: Journal. Contribution: Peer reviewer for. Title: Journal of Physics G: Nuclear and Particle Physics (Institute of Physics UK). ISSN/ISBN: 1361-6471 (online), 0954-3899 (print). Type: International.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Bubble structure in N=28 isotones. ISSN/ISBN: 65. Type: International. Journal: DAE Symp. on Nucl. Phys. 65 (2021) 166.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: E(5) critical point symmetry in 48Ti and 52Ti. ISSN/ISBN: 9788196745356. Type: International. Journal: DAE Symp. Nucl. Phys. 68 (2025) 777.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Structure of 8B and astrophysical S17 factor. ISSN/ISBN: 1361-6471 (online), 0954-3899 (print). Type: International. Journal: J. Phys. G: Nucl. Part. Phys. 31 (2005) S1531-S1535. DOI: 10.1088/0954-3899/31/10/026.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Microscopic study of nuclear structure of 128-138 I nuclei within the projected shell model for +ve and -ve parity states. ISSN/ISBN: 0217-7323 (online), 1793-6632 (online). Type: International. Journal: Modern Physics Letters A Vol. 35, No. 29, 2050243 (2020). DOI: 10.1142/S0217732320502430.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Constraining equations of state for massive neutron star within relativistic mean field models. ISSN/ISBN: 1434-601X (electronic), 1434-6001 (print). Type: International. Journal: Eur. Phys. J. A (2024) 60:17. DOI: 10.1140/EPJA/S10050-024-01237-2.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: A study of shell structure in normal to exotic nuclides within relativistic Hartree-Bogoliubov approximation. ISSN/ISBN: 0217-7323 (online), 1793-6632 (online). Type: International. Journal: Modern Physics Letters A Vol. 34, No. 02, 1950013 (2019). DOI: 10.1142/S0217732319500135.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Structure of 8B and astrophysical S17 factor in Skyrme Hartree-Fock theory. ISSN/ISBN: 2469-9993 (online), 2469-9985 (print). Type: International. Journal: Physical Review C 68, 054320 (2003). DOI: 10.1103/PHYSREVC.68.054320.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Microscopic study of the shell structure evolution in isotopes of light to middle mass range nuclides. ISSN/ISBN: 0375-9474 (print), 1873-1554 (online). Type: International. Journal: Nuclear Physics A Volume 1002, October 2020, 121981. DOI: 10.1016/J.NUCLPHYSA.2020.121981.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Studies of 44Ti and 48Cr nuclei within variational mean field theory. ISSN/ISBN: 0218-3013 (print), 1793-6608 (online). Type: International. Journal: International Journal of Modern Physics E Vol. 19, No. 11, pp. 2265-2284 (2010). DOI: 10.1142/S0218301310016648.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Nuclear and neutron star properties within the PREX-II motivated parameterization of relativistic mean field model. ISSN/ISBN: 9788195922512. Type: International. Journal: DAE Symp. on Nucl. Phys. 66 (2022) 796.</li>
+            <li>Nature: Journal. Contribution: Peer reviewer for. Title: Frontiers in Physics. ISSN/ISBN: 2296-424X. Type: International.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Nuclear matter properties at finite temperature within extended relativistic mean field model. ISSN/ISBN: 56. Type: National. Journal: DAE Symp. on Nucl. Phys. 56 (2011) 696.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Constraints on EOS from recently observed massive neutron stars. ISSN/ISBN: 60. Type: National. Journal: DAE-BRNS Symp. on Nucl. Phys. 60 (2015) 886.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Effect of pairing strength on bubble structure of 34Si. ISSN/ISBN: 9788195473397. Type: International. Journal: DAE Symp. on Nucl. Phys. 67 (2023) 311.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Two-neutrino double-beta decay matrix elements for ground and excited states of Ge and Se nuclei. ISSN/ISBN: 2469-9993 (online), 2469-9985 (print). Type: International. Journal: Physical Review C 50 (1994) R2660.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Influence of weakly bound 9Be in fusion by comparing 9Be+116Sn and 10B+115In reactions. ISSN/ISBN: 53. Type: National. Journal: DAE-BRNS Symp. on Nuclear Physics Vol 53, 411 (2008).</li>
+            <li>Nature: Book. Contribution: Chapter in a book. Title: Nuclear structure and dynamics. ISSN/ISBN: 81-7484-032-X. Publisher: Phoenix Publishing House Pvt Ltd 2000.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Structural properties of rotating hybrid compact stars with color-flavor-locked quark matter core and their tidal deformability. ISSN/ISBN: 1434-601X (electronic), 1434-6001 (print). Type: International. Journal: Eur. Phys. J. A (2022) 58:93. DOI: 10.1140/EPJA/S10050-022-00744-4.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Analysis of neutron star observables: a Bayesian approach. ISSN/ISBN: 9788196745356. Type: International. Journal: DAE Symp. on Nucl. Phys. 68 (2024) 823.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Structure properties of hadron stars under strong magnetic fields. ISSN/ISBN: 61. Type: National. Journal: DAE-BRNS Symp. on Nucl. Phys. 60 (2015) 870.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Nuclear shape evolution and shape coexistence in Zr and Mo isotopes. ISSN/ISBN: 1434-601X (electronic), 1434-6001 (print). Type: International. Journal: Eur. Phys. J. A (2021) 57:36. DOI: 10.1140/EPJA/S10050-021-00346-6.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Study of yrast spectra, band structure and backbending in 76Ge and 76Se within the projected shell model. ISSN/ISBN: 63. Type: International. Journal: DAE International Symp. on Nucl. Phys. 63 (2018) 158.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Microscopic study of shape evolution and ground-state properties of iodine isotopes. ISSN/ISBN: 1402-4896. Type: International. Journal: Phys. Scr. 96 (2021) 025301. DOI: 10.1088/1402-4896/ABCF66.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Structural properties of rotating hybrid stars with color-superconducting quark matter. ISSN/ISBN: 63. Type: International. Journal: DAE International Symp. on Nucl. Phys. 63 (2018) 782.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: A study of charge radii in Si, S, Ar and Ca nuclides within relativistic Hartree-Fock-Bogoliubov approximation. ISSN/ISBN: 63. Type: International. Journal: DAE International Symp. on Nucl. Phys. 63 (2018) 256.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Neutron stars in a Skyrme model with lambda hyperons. ISSN/ISBN: 57. Type: National. Journal: DAE Symp. on Nucl. Phys. 57 (2012) 626.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: RMF-based microscopic study of ground-state properties and nuclear shape transitions in even-even Po isotopes. ISSN/ISBN: 0587-4254 (print), 1509-5770 (electronic). Type: International. Journal: Acta Physica Polonica B, 53, 2-A3 (2022). DOI: 10.5506/APHYSPOLB.53.2-A3.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Structure of Lambda-Lambda hypernuclei with the Skyrme-Hartree-Fock theory. ISSN/ISBN: 55. Type: National. Journal: DAE-BRNS Symp. on Nuclear Physics Vol 55, 32 (2010).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Projected Hartree-Fock-Bogoliubov model studies of double beta decay processes. ISSN/ISBN: 40. Type: National. Journal: DAE Symp. on Nucl. Phys. 40 (1997).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Double beta decay: potential problem of future. ISSN/ISBN: 41. Type: National. Journal: DAE Symp. on Nucl. Phys. 41 (1998).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Reflection of sudden change in occupancy of F5/2 on transition charge densities. ISSN/ISBN: 35. Type: International. Journal: DAE Symp. (Nucl. Phys.) Proc. 35B (1992) 28.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Two neutrino double beta decay matrix elements and half-life for 64Zn and 110Cd nuclei decay. ISSN/ISBN: 37. Type: International. Journal: DAE Symp. (Nucl. Phys.) Proc. 37B (1994).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Single author. Title: Neutron-proton interaction and backbending in 48,50Cr nuclei. ISSN/ISBN: 1361-6471 (online), 0954-3899 (print). Type: International. Journal: J. Phys. G: Nucl. Part. Phys. 30 (2004) 1465-1477. PII: S0954-3899(04)82940-2.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: RMF model based investigation of two neutron separation energies for middle weight nuclides near drip lines. ISSN/ISBN: 63. Type: International. Journal: DAE International Symp. on Nucl. Phys. 63 (2018) 334.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Quadrupole quadrupole plus pairing interaction application to transition charge density calculations in palladium nuclei. ISSN/ISBN: 2469-9993 (online), 2469-9985 (print). Type: International. Journal: Physical Review C 50 (1994).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Analysis of neutron star observables: a Bayesian approach. ISSN/ISBN: 9788196745356. Type: International. Journal: DAE Symp. Nucl. Phys. 68 (2025) 783.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Study of triaxial deformation variable gamma in even even nuclei. ISSN/ISBN: 56. Type: National. Journal: DAE Symp. on Nucl. Phys. 56 (2011) 418.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Entanglement concentration of multi-qubit entangled states: an IBM Quantum Experience. ISSN/ISBN: 2196-5609. Type: International. Journal: Quantum Stud.: Math. Found. 10, 329-342 (2023). DOI: 10.1007/S40509-023-00298-0.</li>
+            <li>Nature: Journal. Contribution: Peer reviewer for. Title: Physical Review C (American Physical Society). ISSN/ISBN: 2469-9993 (online), 2469-9985 (print). Type: International.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: The microscopic studies of the even-even 12-28O, 34-60Ca, 48-80Ni, and 100-134Sn using covariant density functional theory. ISSN/ISBN: 0375-9474 (print), 1873-1554 (online). Type: International. Journal: Nuclear Physics A Volume 1022, June 2022, 122429. DOI: 10.1016/J.NUCLPHYSA.2022.122429.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Investigation of rotational band in 183,185 Ir deformed nuclei within projected shell model. ISSN/ISBN: 62. Type: National. Journal: DAE Symp. on Nucl. Phys. 62 (2017) 198.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Study of even-even lead (Pb) isotopes based on covariant density functional theory. ISSN/ISBN: 9788195922512. Type: International. Journal: DAE Symp. on Nucl. Phys. 66 (2022) 294.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Polarization and angular correlation measurements in 84Sr. ISSN/ISBN: 65. Type: International. Journal: DAE Symp. on Nucl. Phys. 65 (2021) 60.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Impact of nuclear symmetry energy on neutron star properties. ISSN/ISBN: 9788196745356. Type: International. Journal: DAE Symp. on Nucl. Phys. 68 (2024) 777.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Equilibrium configurations of rapidly rotating compact stars: hybrid equations of state. ISSN/ISBN: 53. Type: National. Journal: DAE-BRNS Symp. on Nuclear Physics Vol 53, 663 (2008).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Transition charge densities for hexadecupole excitation in some germanium nuclei. ISSN/ISBN: 34. Type: National. Journal: DAE Symp. (Nucl. Phys.) Proc. 34B (1991) 103.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Study of yrast spectra, yrast energy splitting and backbending for Te, Xe within the framework of projected shell model. ISSN/ISBN: 63. Type: International. Journal: DAE International Symp. on Nucl. Phys. 63 (2018) 262.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Lifetime measurement in 103Pd. ISSN/ISBN: 63. Type: International. Journal: DAE International Symp. on Nucl. Phys. 63 (2018) 158.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Properties of rotating protoneutron star having Keplerian frequency within the extended field theoretical model. ISSN/ISBN: 59. Type: National. Journal: DAE Symp. on Nucl. Phys. 59 (2014) 806.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Effect of temperature on Keplerian velocity of protoneutron star within extended field theoretical model. ISSN/ISBN: 56. Type: National. Journal: DAE Symp. on Nucl. Phys. 56 (2011) 722.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Nuclear matter equation of state at finite temperature within extended relativistic mean field model. ISSN/ISBN: 55. Type: National. Journal: DAE-BRNS Symp. on Nuclear Physics Vol 55, 458 (2010).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Properties of static limit and rotating equilibrium sequences of compact stars: systematic correlations and constraints. ISSN/ISBN: 0375-9474 (print), 1873-1554 (online). Type: International. Journal: Nuclear Physics A Volume 836, Issues 1-2, 1 May 2010, Pages 183-197. DOI: 10.1016/J.NUCLPHYSA.2009.12.063.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Density and temperature dependence of symmetry energy and incompressibility within relativistic mean field model. ISSN/ISBN: 61. Type: National. Journal: DAE-BRNS Symp. on Nucl. Phys. 61 (2016) 908.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Properties of nuclear matter and neutron star in light of CREX result: a covariance analysis. ISSN/ISBN: 9788195473397. Type: International. Journal: DAE Symp. on Nucl. Phys. 67 (2023) 811.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Systematics of triaxial moment of inertia and deformation parameters (beta, gamma) in even even nuclei of mass region 90-120. ISSN/ISBN: 57. Type: National. Journal: DAE Symp. on Nucl. Phys. 57 (2012) 248.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Microscopic study of nuclear structure dynamics of neutron-deficient 100-110Cd isotopes within the projected shell model. ISSN/ISBN: 0217-7323 (online), 1793-6632 (online). Type: International. Journal: Modern Physics Letters A Vol. 35, No. 23, 2050189 (2020). DOI: 10.1142/S0217732320501898.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Double-Lambda hypernuclei within a Skyrme-Hartree-Fock approach. ISSN/ISBN: 0218-3013 (print), 1793-6608 (online). Type: International. Journal: International Journal of Modern Physics E Vol. 23, No. 05, 1450026 (2014). DOI: 10.1142/S0218301314500268.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Signature splitting in pi d5/2 band of 183Ir. ISSN/ISBN: 64. Type: National. Journal: DAE Symp. on Nucl. Phys. 64 (2019) 190.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Probing the symmetry energy and asymmetric dense nuclear matter properties in light of neutron skin thickness of 208Pb. ISSN/ISBN: 9788196745356. Type: International. Journal: DAE Symp. on Nucl. Phys. 68 (2024) 779.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Quadrupole deformation in isospace of all pairing modes. ISSN/ISBN: 53. Type: National. Journal: DAE-BRNS Symp. on Nuclear Physics Vol 53, 313 (2008).</li>
+            <li>Nature: Journal. Contribution: Editor in chief. Title: ISST Journal of Applied Physics. ISSN/ISBN: 0976-903X. Type: International.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: A study of trends of neutron skin thickness and proton radii of mirror nuclei within the covariant density functional theory. ISSN/ISBN: 0217-7323 (online), 1793-6632 (online). Type: International. Journal: Modern Physics Letters A (2024) 2450022 (21 pages). DOI: 10.1142/S0217732324500226.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: A study of charge radii and neutron skin thickness near nuclear drip lines. ISSN/ISBN: 0375-9474 (print), 1873-1554 (online). Type: International. Journal: Nuclear Physics A Volume 992, December 2019, 121623. DOI: 10.1016/J.NUCLPHYSA.2019.121623.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Microscopic study of the shell structure evolution in isotopes of light to middle mass range nuclides. ISSN/ISBN: 0375-9474 (print), 1873-1554 (online). Type: International. Journal: Nuclear Physics A Volume 1002 (2020) 121981. DOI: 10.1016/J.NUCLPHYSA.2020.121981.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Nonrotating and rotating neutron stars in the extended field theoretical model. ISSN/ISBN: 2469-9993 (online), 2469-9985 (print). Type: International. Journal: Physical Review C 76, 045801 (2007). DOI: 10.1103/PHYSREVC.76.045801.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Evidence of antimagnetic rotational motion in 103Pd. ISSN/ISBN: 2469-9993 (online), 2469-9985 (print). Type: International. Journal: Physical Review C 103, 024324 (2021). DOI: 10.1103/PHYSREVC.103.024324.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Nuclear matter and neutron star observables post CREX-PREX-II results. ISSN/ISBN: 9788196745356. Type: International. Journal: DAE Symp. on Nucl. Phys. 68 (2024) 783.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: First author. Title: Properties of rotating protoneutron star within the extended field theoretical model. ISSN/ISBN: 57. Type: National. Journal: DAE Symp. on Nucl. Phys. 57 (2012) 616.</li>
+            <li>Nature: Journal. Contribution: Peer reviewer for. Title: Pramana: Journal of Physics. ISSN/ISBN: 03044289, 09737111. Type: International.</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Parameterization of the extended density dependent Skyrme effective forces. ISSN/ISBN: 50. Type: National. Journal: DAE-BRNS Nucl. Phys. Vol. 50, 281 (2005).</li>
+            <li>Nature: Articles in recognized professional/academic journal. Contribution: Other/Joint author. Title: Rotating hadron stars under strong magnetic fields. ISSN/ISBN: 63. Type: International. Journal: DAE International Symp. on Nucl. Phys. 63 (2018) 780.</li>
+          </ol>
+        </div>
+      </details>
+    </section>
+
+    <section class="detail-section">
+      <h2>Conference Presentations</h2>
+      <details class="detail-disclosure">
+        <summary>Scholarly presentations in conferences (20 entries)</summary>
+        <div class="detail-card">
+          <ol class="detail-bullets publications-list">
+            <li>Title: The S17(0)-factor for 7Be (p,gamma)8B reaction from the analysis of nuclear reactions and structure. Conference: 43rd International DAE Symposium on Nuclear Physics (BARC Mumbai). Type: International. Date: 18-12-2000.</li>
+            <li>Title: Computing of atomic nuclei and nuclear matter. Conference: Simulation Studies and Large Scale Computing, IUAC New Delhi. Type: National. Date: 31-10-2009.</li>
+            <li>Title: Some observations in the transition charge densities of medium mass nuclei. Conference: XII International Conference (PANIC 93) on Particles and Nuclei, Perugia (Italy). Type: International. Date: 29-06-1993.</li>
+            <li>Title: Structure of 8B and astrophysical S17 factor. Conference: International Conference on the Interface Between Nuclear Structure Astrophysics and Reactions (University of Surrey, Guildford, UK). Type: International. Date: 05-01-2005.</li>
+            <li>Title: Low density equation of state of symmetric and asymmetric nuclear matter within an extended relativistic mean field model. Conference: 58th International DAE Symposium on Nuclear Physics (BARC Mumbai, India). Type: International. Date: 02-12-2013.</li>
+            <li>Title: A new measurement of D(7Be,8B)N reaction at E(C.M.) = 4.5 MeV for the extraction of S17(0) factor using ANC method. Conference: International Conference on Radioactive Nuclear Beams, Argonne, IL (United States), 22-26 Sep 2003. Type: International. Date: 22-09-2003.</li>
+            <li>Title: Importance of the structure of 8B nucleus. Conference: DAE-BRNS Symposium on Nuclear Physics. Type: International. Date: 06-12-2004.</li>
+            <li>Title: Impact of CFL locking in quark phase on equation of state of hybrid star. Conference: Multifragmentation in Heavy-Ion Reactions Theory and Experiments. Type: International. Date: 25-03-2019.</li>
+            <li>Title: Structure properties of hypernuclei with Skyrme force based energy density functionals. Conference: Effective Field Theories in the Many Body Problem at Institution for Nuclear Theory, University of Washington, USA. Type: International. Date: 11-05-2009.</li>
+            <li>Title: Neutron star properties with accurately calibrated field theoretical model. Conference: Physics and Astrophysics of Hadrons and Hadronic Matter. Type: National. Date: 16-06-2008.</li>
+            <li>Title: Rotating hadron stars under strong magnetic field. Conference: 63rd DAE Symposium on Nuclear Physics (BARC Mumbai, India). Type: International. Date: 10-12-2018.</li>
+            <li>Title: Isospin invariant N-P pairing correlations in N=Z nuclei, 47B (2004) 30. Conference: DAE-BRNS Symposium on Nuclear Physics. Type: International. Date: 06-12-2004.</li>
+            <li>Title: Effective Lambda N and Lambda Lambda interactions with the Skyrme-Hartree-Fock theory. Conference: 54th International DAE Symposium on Nuclear Physics (BARC Mumbai). Type: International. Date: 21-12-2009.</li>
+            <li>Title: Microscopic study of binding energies in odd-mass exotic isotopes within RHB and HFB formalism. Conference: 65th DAE Symposium on Nuclear Physics (BARC, Anushaktinagar Mumbai, India). Type: International. Date: 01-12-2021.</li>
+            <li>Title: Double beta decay matrix elements for two neutrino decay mode of some selenium and krypton nuclei. Conference: XII International Conference (PANIC 93) on Particles and Nuclei, Perugia (Italy). Type: International. Date: 28-06-1993.</li>
+            <li>Title: Study of even-even lead (Pb) isotopes based on covariant density functional theory. Conference: 66th DAE Symposium on Nuclear Physics, Cotton University Guwahati, Assam. Type: International. Date: 01-12-2022.</li>
+            <li>Title: Double beta decay matrix elements for two neutrino decay mode of some selenium and krypton nuclei. Conference: Published in XII International Conference (PANIC 93) on Particles and Nuclei, Perugia (Italy). Type: International. Date: 28-06-1993.</li>
+            <li>Title: Some observations in the transition charge densities of medium mass nuclei. Conference: XII International Conference (PANIC 93) on Particles and Nuclei, Perugia (Italy). Type: International. Date: 28-06-1993.</li>
+            <li>Title: Double beta decay half-lives for 76Ge and 82Se. Conference: DAE HEP Symp. Vol. 1 (1994-95). Type: National. Date: 26-12-1994.</li>
+            <li>Title: Rotating hadron stars under strong magnetic fields. Conference: 63rd DAE Symposium on Nuclear Physics (BARC Mumbai, India). Type: International. Date: 10-12-2018.</li>
+          </ol>
+        </div>
+      </details>
+    </section>
+
+    <section class="detail-section">
+      <h2>Participation in National/International Fora</h2>
+      <div class="detail-card">
+        <ul class="detail-bullets">
+          <li>Others (specify), international: 04 events.</li>
+          <li>Plenary lectures/invited talks, international: 65 events.</li>
+          <li>Congresses attended, international: 35 events.</li>
+          <li>Plenary lectures/invited talks, international: 25 events.</li>
+          <li>Examinership etc., national: 154 assignments.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Research Projects</h2>
+      <div class="detail-grid">
+        <div class="detail-card">
+          <h3>University Grants Commission, New Delhi</h3>
+          <p><strong>Nature of project:</strong> Laboratories equipment SAP I and SAP II</p>
+          <p><strong>Duration:</strong> 60 months</p>
+          <p><strong>Amount of grant:</strong> More than 10 lakhs (INR)</p>
+          <p><strong>Level:</strong> National</p>
+        </div>
+        <div class="detail-card">
+          <h3>Board of Nuclear Research and Science</h3>
+          <p><strong>Nature of project:</strong> Research</p>
+          <p><strong>Duration:</strong> 36 months</p>
+          <p><strong>Amount of grant:</strong> More than 10 lakhs (INR)</p>
+          <p><strong>Level:</strong> National</p>
+        </div>
+        <div class="detail-card">
+          <h3>Department of Science and Technology - FIST</h3>
+          <p><strong>Nature of project:</strong> Research laboratories and teaching laboratories</p>
+          <p><strong>Duration:</strong> 60 months</p>
+          <p><strong>Amount of grant:</strong> More than 10 lakhs (INR)</p>
+          <p><strong>Level:</strong> National</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Doctoral Supervision</h2>
+      <div class="detail-card">
+        <p><strong>Ph.D. successfully guided:</strong> 14</p>
+      </div>
+    </section>
+  </main>
+
+  <svg id="dot" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" viewBox="0 0 30 30">
+    <circle r="2.5" cx="15" cy="15"/>
+    <text x="7.5" y="16.5">Check</text>
+  </svg>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
